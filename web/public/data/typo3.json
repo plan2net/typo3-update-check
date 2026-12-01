@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-01T22:25:20+00:00",
+    "generatedAt": "2026-12-01T23:22:42+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3647,7 +3647,7 @@
             "cve": "CVE-2026-123824",
             "package": "symfony/config",
             "optional": false,
-            "severity": "unknown",
+            "severity": "low",
             "title": "XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
             "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5jff-8h8q-r5qx",
