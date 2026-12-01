@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-01T21:24:43+00:00",
+    "generatedAt": "2026-12-01T22:25:20+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3473,7 +3473,7 @@
             "cve": "CVE-2026-123125",
             "package": "symfony/validator",
             "optional": false,
-            "severity": "unknown",
+            "severity": "medium",
             "title": "Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
             "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4qpf-57w4-m3wc",
