@@ -434,16 +434,16 @@
         }
     },
     "PKSA-c8kp-f3wr-5vmd|optional|typo3/cms-impexp": {
-        "contentHash": "6aee79cda94de7d3dc2c7ee9d37549ff3923f5c3a44f2cf0aa91d63b93dc4540",
+        "contentHash": "cd093af30f2b1faf770e4c50ce1104833c0f10eb42228747cca6bc1f126f1044",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "A specially prepared import file can write files with any content to any folder the web server can write to. That includes placing a program file in the public website folder, which lets the attacker run their own code on the server.",
-                "urgency": "Schedule this soon if the import/export module is installed, though only administrators, or other backend users who have been explicitly allowed to import, can use the module. Sites where imports have been opened up to non-admin users should update first."
+                "plainImpact": "A specially prepared import file can write files with any content to any place the web server can write to, such as a program file in the public website folder. That lets the attacker run their own code on the server.",
+                "urgency": "Schedule this soon if administrators use the import feature or if importing is switched on for regular backend users. It requires a backend login with import rights, so the risk depends on who has those rights."
             },
             "de": {
-                "plainImpact": "Mit einer präparierten Importdatei im Import/Export-Modul kann jemand Dateien mit beliebigem Inhalt an fast jeden Ort auf dem Server schreiben, auch ausführbaren Programmcode in den öffentlichen Webordner. Damit kann er eigenen Code auf dem Server ausführen und die Website übernehmen.",
-                "urgency": "Bald einplanen, wenn das Import/Export-Modul installiert ist, denn die Folgen sind schwer. Ausnutzen können es nur Administratoren im Backend oder normale Backend-Benutzer, denen das Importieren ausdrücklich erlaubt wurde."
+                "plainImpact": "Mit einer präparierten Importdatei im Import/Export-Modul kann jemand beliebige Dateien an jeden Ort schreiben, an dem der Webserver schreiben darf. So lässt sich eigener Programmcode auf dem Server ablegen und ausführen.",
+                "urgency": "Bald einplanen, wenn Administratoren oder andere Backend-Nutzer mit freigeschaltetem Import das Modul nutzen können. Ohne solche Konten ist der Fehler nicht ausnutzbar."
             }
         }
     },
@@ -462,16 +462,16 @@
         }
     },
     "PKSA-cq99-bswg-h27z|core|typo3/cms-backend": {
-        "contentHash": "8ab15b7660de27e1945055178c4def6bf5bfc2b9564df852efdaa19525b20018",
+        "contentHash": "874497dfe654f7f4584dd51a7735c9eaf7c65ed7adcd4bba0bfd055a4a1388a0",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "Any logged-in backend user, even one with no file access at all, can create video link files with a partly chosen name directly in the public website folder. Combined with a second related flaw, this can switch the installer back on, create a new administrator account and run any code on the server.",
-                "urgency": "Update right away on any site where people other than fully trusted administrators can log into the backend. The severity is not rated, but the described chain ends in full control of the server."
+                "plainImpact": "Any logged-in backend user, even one with no file access at all, can create video link files with a partly chosen name directly in the site's public main folder. Combined with a second advisory (TYPO3-CORE-SA-2026-027), this can switch the installer back on, letting them create a new administrator and run their own code on the server.",
+                "urgency": "Schedule this update soon on every site that has backend users you do not fully trust. Apply it together with the fix for the related second advisory."
             },
             "de": {
-                "plainImpact": "Jeder angemeldete Backend-Benutzer, auch einer ohne Dateirechte, kann über die Funktion zum Einbinden von Online-Videos Dateien mit teilweise frei wählbarem Namen direkt im öffentlichen Hauptordner der Website anlegen. Zusammen mit einer zweiten Lücke (TYPO3-CORE-SA-2026-027) lässt sich so die Installationsoberfläche wieder einschalten, ein neues Administratorkonto anlegen und am Ende beliebiger Code auf dem Server ausführen.",
-                "urgency": "Bald einplanen, wenn Personen ein Backend-Konto haben, denen nicht voll vertraut wird, besonders zusammen mit dem Update für die zweite Lücke. Ohne solche Benutzerkonten ist die Gefahr gering, weil der Angriff immer eine Anmeldung im Backend voraussetzt."
+                "plainImpact": "Jeder angemeldete Backend-Benutzer, auch einer mit sehr wenigen Rechten, kann über die Funktion zum Einbinden von Videos (etwa YouTube oder Vimeo) Dateien mit teilweise frei wählbarem Namen direkt in das öffentliche Hauptverzeichnis der Website legen. Zusammen mit einer zweiten Lücke (TYPO3-CORE-SA-2026-027) lässt sich so die Einrichtungsoberfläche wieder einschalten, ein neues Administratorkonto anlegen und am Ende beliebiger Programmcode auf dem Server ausführen.",
+                "urgency": "Zeitnah einplanen, besonders wenn es Backend-Zugänge für Personen gibt, denen nicht voll vertraut wird. Ohne solche Benutzerkonten ist das Risiko geringer, weil ein Backend-Login nötig ist."
             }
         }
     },
@@ -518,16 +518,16 @@
         }
     },
     "PKSA-fykt-pmbg-txnv|optional|typo3/cms-form": {
-        "contentHash": "56365490f90e71ca7b05f88e09a81cc10cea8cf9054ca52d5281c4e8a121e01d",
+        "contentHash": "fd434e43ed215706d4ab79075fa642eb201e1d5b1fa8dc26b2fec0b7533fada9",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "Files uploaded through a form can land in the standard public upload folder instead of the protected folder the form was set up to use. Anyone who finds those files can open them directly, without the access checks the protected folder would apply.",
-                "urgency": "Schedule this soon if any form with file or image uploads saves to a custom, non-public folder, and check the public upload folder for files that should have been protected. Forms that keep the default upload location are not affected."
+                "plainImpact": "Files that visitors upload through a form can land in the default public folder instead of the protected folder set for that form. Anyone who knows or guesses the file address can then open those files without any access check.",
+                "urgency": "Schedule this soon if any form has file or image uploads set to save into a custom, non-public folder. Forms that keep the default upload folder are not affected."
             },
             "de": {
-                "plainImpact": "Dateien, die über ein Formular hochgeladen werden, landen im allgemeinen, öffentlich erreichbaren Upload-Ordner statt im eingestellten geschützten Ordner. Dort kann sie jeder ohne Zugriffsprüfung direkt abrufen.",
-                "urgency": "Betrifft nur Formulare mit Datei- oder Bild-Upload, für die ein eigener Speicherort eingestellt ist; Formulare mit dem Standard-Speicherort sind nicht betroffen. Wenn solche Formulare vertrauliche Dateien annehmen, zeitnah einplanen und den allgemeinen Upload-Ordner auf dort abgelegte Dateien prüfen."
+                "plainImpact": "Dateien, die über ein Formular hochgeladen werden, landen im allgemeinen Standardordner statt im eingestellten geschützten Ordner. Dort kann sie jeder direkt abrufen, ohne dass geprüft wird, wer Zugriff haben darf.",
+                "urgency": "Bald einplanen, wenn Formulare mit Datei- oder Bild-Upload einen eigenen, nicht öffentlichen Zielordner nutzen, und bereits hochgeladene Dateien im Standardordner prüfen. Formulare mit dem voreingestellten Zielordner sind nicht betroffen."
             }
         }
     },
