@@ -756,16 +756,16 @@
         }
     },
     "PKSA-p95h-d713-w1tb|optional|typo3/cms-form": {
-        "contentHash": "3dc8965b16cc66acdc0ca7c0618b1ea67b35a0541a746958154bf30ac404c035",
+        "contentHash": "70f68806b754afce3949945383276d04fffdb960827b2871df3645d18ebbf562",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "Visitors who are not logged in can upload any kind of file, including web pages or images that contain code, through a form upload field that has no allowed file types set. If someone knows where the uploaded file lives, opening it can run that code in the browser of whoever views it.",
-                "urgency": "This only affects forms with upload fields where no allowed file types are set, for example forms written by hand or with every file type unticked in the form editor. Schedule this soon if such forms exist, especially if the upload folder is public and the web server does not apply the security headers TYPO3 recommends for that folder."
+                "plainImpact": "Visitors without a login can upload any file type, such as web pages or images that contain code, through a form upload field that has no allowed file types set. If they find the address of that file, the code can run in the browser of anyone who opens it.",
+                "urgency": "Act soon if any form has an upload field with no allowed file types set, for example in hand-written form files or when all types were unticked in the form editor. The risk is lower if the upload folder is not public or the web server applies the security headers TYPO3 recommends for that folder."
             },
             "de": {
-                "plainImpact": "Besucher ohne Anmeldung können über ein Formular beliebige Dateien hochladen, zum Beispiel Webseiten- oder Bilddateien mit eingebautem Code, die dann öffentlich abrufbar liegen. Kennt jemand die Adresse einer solchen Datei, kann dieser Code im Browser von Leuten laufen, die die Datei öffnen.",
-                "urgency": "Betrifft nur Formulare mit Datei- oder Bild-Upload, bei denen keine erlaubten Dateiarten eingetragen sind, etwa in von Hand geschriebenen Formularen oder wenn im Formular-Editor alle Dateiarten abgewählt wurden. Bald einplanen, wenn solche Formulare existieren und der Webserver für den Upload-Ordner nicht die von TYPO3 empfohlenen Sicherheitsregeln für Browser setzt."
+                "plainImpact": "Besucher ohne Anmeldung können über ein Formular Dateien hochladen, die Code enthalten, etwa Webseiten- oder Bilddateien mit eingebettetem Code. Wer die Adresse einer solchen Datei kennt, kann damit Code im Browser anderer Personen ausführen lassen, die diese Datei öffnen.",
+                "urgency": "Betrifft nur Formulare mit Upload-Feldern, bei denen keine erlaubten Dateiarten festgelegt sind, und nur, wenn der Webserver für den Upload-Ordner nicht die von TYPO3 empfohlenen Sicherheitsregeln setzt. Trifft beides zu, das Update zeitnah einplanen."
             }
         }
     },
