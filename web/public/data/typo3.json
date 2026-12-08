@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-06T11:20:16+00:00",
+    "generatedAt": "2026-12-08T12:25:44+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -372,9 +372,15 @@
         "13": {
             "maintainedUntil": "2027-12-31T00:00:00+01:00",
             "eltsUntil": "2030-12-31T00:00:00+01:00",
-            "latestFree": "13.4.40",
-            "latestElts": "13.4.40",
+            "latestFree": "13.4.41",
+            "latestElts": "13.4.41",
             "releases": [
+                {
+                    "version": "13.4.41",
+                    "date": "2026-12-08T11:37:07+01:00",
+                    "type": "regular",
+                    "elts": false
+                },
                 {
                     "version": "13.4.40",
                     "date": "2026-11-17T10:47:48+01:00",
@@ -668,9 +674,15 @@
         "14": {
             "maintainedUntil": "2029-06-30T00:00:00+02:00",
             "eltsUntil": "2032-06-30T00:00:00+02:00",
-            "latestFree": "14.3.12",
-            "latestElts": "14.3.12",
+            "latestFree": "14.3.13",
+            "latestElts": "14.3.13",
             "releases": [
+                {
+                    "version": "14.3.13",
+                    "date": "2026-12-08T11:48:09+01:00",
+                    "type": "regular",
+                    "elts": false
+                },
                 {
                     "version": "14.3.12",
                     "date": "2026-11-17T10:55:22+01:00",
@@ -3368,15 +3380,15 @@
             "affected": {
                 "14": {
                     "from": "14.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 },
                 "12": {
                     "from": "12.0.0",
@@ -3685,15 +3697,15 @@
             "affected": {
                 "14": {
                     "from": "14.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.4.20",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 }
             },
             "explanation": null
@@ -3710,15 +3722,15 @@
             "affected": {
                 "14": {
                     "from": "14.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.4.10",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 }
             },
             "explanation": null
@@ -4238,15 +4250,15 @@
             "affected": {
                 "14": {
                     "from": "14.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 },
                 "12": {
                     "from": "12.0.0",
@@ -4449,15 +4461,15 @@
             "affected": {
                 "14": {
                     "from": "14.0.0",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.4.20",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 }
             },
             "explanation": null
@@ -4772,15 +4784,15 @@
             "affected": {
                 "14": {
                     "from": "14.3.10",
-                    "fixedIn": null,
+                    "fixedIn": "14.3.13",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.13"
                 },
                 "13": {
                     "from": "13.4.37",
-                    "fixedIn": null,
+                    "fixedIn": "13.4.41",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.41"
                 }
             },
             "explanation": null
