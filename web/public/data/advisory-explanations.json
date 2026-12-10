@@ -84,16 +84,16 @@
         }
     },
     "PKSA-32mm-z25f-2ysj|core|typo3/cms-core": {
-        "contentHash": "472134aacd24303c5d6f3af98114a8bc4e0bb041019c7d0bdc8fca28573a566e",
+        "contentHash": "a0e99997a216ed50c9ce4b1bb6a31c7f69156a97dbde60976b27ede487c93b5b",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "A logged-in backend user can put records and files into the clipboard even when they are not allowed to see them. This lets them learn details about records and files their permissions should hide from them.",
-                "urgency": "Plan this for the next regular update if several people with different permission levels work in the backend. If only fully trusted users have backend access, the risk is small."
+                "plainImpact": "Logged-in backend users can put any record or file into their own copy-and-paste list, even ones they are not allowed to see. This lets them learn details about records and files their permissions should hide.",
+                "urgency": "Plan this for your next regular update, sooner if backend users have different access levels. It only matters for people who can log into the backend."
             },
             "de": {
-                "plainImpact": "Angemeldete Backend-Benutzer können beliebige Datensätze und Dateien in die Zwischenablage von TYPO3 legen, auch wenn sie diese gar nicht sehen dürfen. So erfahren sie Dinge über Inhalte und Dateien, für die sie keine Leserechte haben.",
-                "urgency": "Zeitnah einplanen, wenn es Backend-Benutzer mit eingeschränkten Rechten gibt; arbeiten nur voll berechtigte Administratoren im Backend, ist die Gefahr gering."
+                "plainImpact": "Angemeldete Redakteure können über die Zwischenablage im Verwaltungsbereich Datensätze und Dateien auswählen, die sie eigentlich nicht sehen dürfen. So erfahren sie Dinge über Inhalte und Dateien, für die sie keine Leserechte haben.",
+                "urgency": "Beim nächsten regulären Update einplanen, da nur Personen mit einem Zugang zum Verwaltungsbereich das ausnutzen können. Dringender ist es, wenn viele Redakteure mit unterschiedlich eingeschränkten Rechten arbeiten."
             }
         }
     },

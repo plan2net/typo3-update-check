@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-10T14:25:34+00:00",
+    "generatedAt": "2026-12-10T15:22:10+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -997,7 +997,16 @@
                     "fixedInElts": true
                 }
             },
-            "explanation": null
+            "explanation": {
+                "en": {
+                    "plainImpact": "Logged-in backend users can put any record or file into their own copy-and-paste list, even ones they are not allowed to see. This lets them learn details about records and files their permissions should hide.",
+                    "urgency": "Plan this for your next regular update, sooner if backend users have different access levels. It only matters for people who can log into the backend."
+                },
+                "de": {
+                    "plainImpact": "Angemeldete Redakteure können über die Zwischenablage im Verwaltungsbereich Datensätze und Dateien auswählen, die sie eigentlich nicht sehen dürfen. So erfahren sie Dinge über Inhalte und Dateien, für die sie keine Leserechte haben.",
+                    "urgency": "Beim nächsten regulären Update einplanen, da nur Personen mit einem Zugang zum Verwaltungsbereich das ausnutzen können. Dringender ist es, wenn viele Redakteure mit unterschiedlich eingeschränkten Rechten arbeiten."
+                }
+            }
         },
         {
             "id": "PKSA-3gg2-48j5-46ky",
