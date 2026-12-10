@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-08T12:25:44+00:00",
+    "generatedAt": "2026-12-10T09:25:30+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3280,10 +3280,10 @@
             "cve": "CVE-2026-118514",
             "package": "symfony/http-foundation",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-118514",
+            "severity": "medium",
+            "title": "HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
+            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3312,9 +3312,9 @@
             "package": "symfony/mailer",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-45068: Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45068",
+            "title": "Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xx3c-qf5g-hc39",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3343,9 +3343,9 @@
             "package": "symfony/mime",
             "optional": false,
             "severity": "high",
-            "title": "CVE-2026-45067: Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45067",
+            "title": "Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-qpmx-3rfj-7rhv",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3373,10 +3373,10 @@
             "cve": "CVE-2026-133754",
             "package": "symfony/routing",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-            "link": "https://symfony.com/cve-2026-133754",
+            "severity": "medium",
+            "title": "UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
+            "affectedVersions": "<5.4.57|>=6,<6.4.51|>=7,<7.4.24|>=8,<8.1.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-wgv4-frv7-c8c5",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3405,9 +3405,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "high",
-            "title": "CVE-2025-64500: Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.50|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.29|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.3.7",
-            "link": "https://symfony.com/blog/cve-2025-64500-incorrect-parsing-of-path-info-can-lead-to-limited-authorization-bypass",
+            "title": "Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
+            "affectedVersions": "<5.4.50|>=6,<6.4.29|>=7,<7.3.7",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3rg7-wf37-54rm",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3429,10 +3429,10 @@
             "cve": "CVE-2026-135803",
             "package": "symfony/filesystem",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-135803: Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-            "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-135803",
+            "severity": "high",
+            "title": "Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
+            "affectedVersions": ">=5.4.0,<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3487,7 +3487,7 @@
             "optional": false,
             "severity": "medium",
             "title": "Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4qpf-57w4-m3wc",
             "affected": {
                 "14": {
@@ -3535,10 +3535,10 @@
             "cve": "CVE-2026-133748",
             "package": "symfony/http-foundation",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-133748",
+            "severity": "medium",
+            "title": "NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
+            "affectedVersions": "<5.4.57|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4q4p-2q78-phfx",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3661,7 +3661,7 @@
             "optional": false,
             "severity": "low",
             "title": "XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5jff-8h8q-r5qx",
             "affected": {
                 "14": {
@@ -3690,10 +3690,10 @@
             "cve": "CVE-2026-133755",
             "package": "symfony/mailer",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
-            "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-            "link": "https://symfony.com/cve-2026-133755",
+            "severity": "medium",
+            "title": "Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
+            "affectedVersions": ">=7.3,<7.4.24|>=8,<8.1.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-c6x5-258c-g3f5",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3715,10 +3715,10 @@
             "cve": "CVE-2026-134791",
             "package": "symfony/expression-language",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-134791: Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
-            "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-            "link": "https://symfony.com/cve-2026-134791",
+            "severity": "high",
+            "title": "Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
+            "affectedVersions": ">=7.2.0,<7.4.24|>=8.0.0,<8.1.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5vf6-gchv-cmcr",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3741,9 +3741,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "CVE-2026-45133: YAML Parser Stack Exhaustion via Unbounded Recursion in Nested Blocks, Sequences, and Mappings",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45133",
+            "title": "YAML Parser Stack Exhaustion via Unbounded Recursion in Nested Blocks, Sequences, and Mappings",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-c2p3-7m5p-cv8x",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3772,9 +3772,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "low",
-            "title": "CVE-2024-50345: Open redirect via browser-sanitized URLs",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
-            "link": "https://symfony.com/cve-2024-50345",
+            "title": "Open redirect via browser-sanitized URLs",
+            "affectedVersions": "<5.4.46|>=6,<6.4.14|>=7,<7.1.7",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-mrqx-rp3w-jpjp",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3859,9 +3859,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-48784: UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.53|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.41|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.13|>=8.0.0,<8.0.13",
-            "link": "https://symfony.com/cve-2026-48784",
+            "title": "UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization",
+            "affectedVersions": "<5.4.53|>=6,<6.4.41|>=7,<7.4.13|>=8,<8.0.13",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-h5x3-xfc9-m39h",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3952,9 +3952,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "CVE-2026-45305: YAML Parser ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45305",
+            "title": "YAML Parser ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-9frc-8383-795m",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4156,10 +4156,10 @@
             "cve": "CVE-2026-135801",
             "package": "symfony/http-foundation",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-135801: Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-            "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-135801",
+            "severity": "low",
+            "title": "Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
+            "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3h27-hjv7-fqjx",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4187,9 +4187,9 @@
             "cve": "CVE-2026-123792",
             "package": "symfony/yaml",
             "optional": false,
-            "severity": "unknown",
+            "severity": "high",
             "title": "Exponential and Quadratic Parse Times in the YAML Parser Let a Single Document Hold a Process",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "affectedVersions": "<5.4.56|>=6.0.0,<6.4.50|>=7.0.0,<7.4.23|>=8.0.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-hwfg-qwvh-2wfx",
             "affected": {
                 "14": {
@@ -4218,9 +4218,9 @@
             "cve": "CVE-2026-121619",
             "package": "symfony/http-foundation",
             "optional": false,
-            "severity": "unknown",
+            "severity": "medium",
             "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
-            "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "affectedVersions": ">=7.2,<7.4.23|>=8,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
             "affected": {
                 "14": {
@@ -4243,10 +4243,10 @@
             "cve": "CVE-2026-133746",
             "package": "symfony/routing",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-            "link": "https://symfony.com/cve-2026-133746",
+            "severity": "medium",
+            "title": "UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
+            "affectedVersions": "<5.4.57|>=6,<6.4.51|>=7,<7.4.24|>=8,<8.1.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-cpx6-mpfq-c6cr",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4305,10 +4305,10 @@
             "cve": "CVE-2026-135802",
             "package": "symfony/http-foundation",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
-            "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-135802",
+            "severity": "medium",
+            "title": "Generated URLs Can Point to a Host Chosen by the Client",
+            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5mx8-mwrp-5693",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4368,9 +4368,9 @@
             "package": "symfony/process",
             "optional": false,
             "severity": "medium",
-            "title": "Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows",
-            "affectedVersions": ">=8.0,<8.0.5|>=7.4,<7.4.5|>=7.3,<7.3.11|>=6.4,<6.4.33|<5.4.51",
-            "link": "https://github.com/advisories/GHSA-r39x-jcww-82v6",
+            "title": "Incorrect argument escaping under MSYS2/Git Bash on Windows can lead to destructive file operations",
+            "affectedVersions": "<5.4.51|>=6.4,<6.4.33|>=7.3,<7.3.11|>=7.4,<7.4.5|>=8.0,<8.0.5",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-r39x-jcww-82v6",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4393,9 +4393,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "CVE-2026-45304: YAML Parser Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45304",
+            "title": "YAML Parser Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4qpc-3hr4-r2p4",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4423,10 +4423,10 @@
             "cve": "CVE-2026-109449",
             "package": "symfony/expression-language",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-109449: Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
-            "affectedVersions": ">=2.4.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.48|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.21|>=8.0.0,<8.1.0|>=8.1.0,<8.1.9",
-            "link": "https://symfony.com/cve-2026-109449",
+            "severity": "high",
+            "title": "Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
+            "affectedVersions": "<5.4.54|>=6,<6.4.48|>=7,<7.4.21|>=8,<8.1.9",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-7rpj-w9pf-39rr",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4454,10 +4454,10 @@
             "cve": "CVE-2026-133751",
             "package": "symfony/mailer",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle",
-            "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-            "link": "https://symfony.com/cve-2026-133751",
+            "severity": "medium",
+            "title": "Mailer's require_tls Can Be Bypassed by a Man in the Middle",
+            "affectedVersions": ">=7.3,<7.4.24|>=8,<8.1.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-rxvg-83cq-mxm7",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4511,9 +4511,9 @@
             "package": "symfony/mime",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-45070: Email Header Injection via Non-Token Characters in Mime Parameter Names",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.55|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.49|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.22|>=8.0.0,<8.1.0|>=8.1.0,<8.1.10",
-            "link": "https://symfony.com/cve-2026-45070",
+            "title": "Email Header Injection via Non-Token Characters in Mime Parameter Names",
+            "affectedVersions": "<5.4.55|>=6,<6.4.49|>=7,<7.4.22|>=8,<8.1.10",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-vqc8-7275-q272",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4542,9 +4542,9 @@
             "package": "symfony/process",
             "optional": false,
             "severity": "high",
-            "title": "CVE-2024-51736: Command execution hijack on Windows with Process class",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
-            "link": "https://symfony.com/cve-2024-51736",
+            "title": "Command execution hijack on Windows with Process class",
+            "affectedVersions": "<5.4.46|>=6,<6.4.14|>=7,<7.1.7",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-qq5c-677p-737q",
             "affected": {
                 "13": {
                     "from": "13.3.0",
@@ -4561,9 +4561,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "high",
-            "title": "CVE-2026-108082: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
-            "affectedVersions": ">=5.4.1,<5.4.54|>=6.0.1,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.46|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.19|>=8.0.0,<8.1.0|>=8.1.0,<8.1.7",
-            "link": "https://symfony.com/cve-2026-108082",
+            "title": "ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
+            "affectedVersions": ">=4.1.0,<5.4.54|>=6,<6.4.46|>=7,<7.4.19|>=8,<8.1.7",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-r925-mgvr-h9cc",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4592,9 +4592,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "high",
-            "title": "CVE-2026-109413: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.45|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.18|>=8.0.0,<8.1.0|>=8.1.0,<8.1.6",
-            "link": "https://symfony.com/cve-2026-109413",
+            "title": "Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
+            "affectedVersions": "<5.4.54|>=6,<6.4.45|>=7,<7.4.18|>=8,<8.1.6",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-2v3c-qxhr-7vpv",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4654,9 +4654,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-48736: IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient",
-            "affectedVersions": ">=6.4.0,<6.4.41|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.13|>=8.0.0,<8.0.13",
-            "link": "https://symfony.com/cve-2026-48736",
+            "title": "IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient",
+            "affectedVersions": ">=6.4,<6.4.41|>=7.0,<7.4.13|>=8.0,<8.0.13",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-38cx-cq6f-5755",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4685,9 +4685,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-118516: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-            "affectedVersions": ">=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-            "link": "https://symfony.com/cve-2026-118516",
+            "title": "Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xqw3-x93m-887x",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4716,9 +4716,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-45065: UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45065",
+            "title": "UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-72xp-p242-47p9",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4747,9 +4747,9 @@
             "package": "symfony/cache",
             "optional": false,
             "severity": "medium",
-            "title": "CVE-2026-45073: SQL Injection in PdoAdapter::doClear() via Unsanitized $prefix",
-            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-            "link": "https://symfony.com/cve-2026-45073",
+            "title": "SQL Injection in PdoAdapter::doClear() via Unsanitized $prefix",
+            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6qh9-h6wf-jgqc",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4777,10 +4777,10 @@
             "cve": "CVE-2026-133760",
             "package": "symfony/expression-language",
             "optional": false,
-            "severity": "unknown",
-            "title": "CVE-2026-133760: Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
+            "severity": "high",
+            "title": "Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
             "affectedVersions": ">=5.4.54,<5.4.57|>=6.4.48,<6.4.51|>=7.4.21,<7.4.24|>=8.1.9,<8.1.12",
-            "link": "https://symfony.com/cve-2026-133760",
+            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-fvvg-g68p-p6q9",
             "affected": {
                 "14": {
                     "from": "14.3.10",
