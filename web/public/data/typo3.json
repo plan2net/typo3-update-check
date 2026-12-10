@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-10T09:25:30+00:00",
+    "generatedAt": "2026-12-10T14:25:34+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -808,8 +808,8 @@
             "optional": true,
             "severity": "medium",
             "title": "TYPO3 CMS Allows Broken Access Control in Redirects Module",
-            "affectedVersions": ">=10.0.0,<=10.4.54|>=11.0.0,<=11.5.48|>=12.0.0,<=12.4.40|>=13.0.0,<=13.4.22|>=14.0.0,<=14.0.1",
-            "link": "https://github.com/advisories/GHSA-6c46-p6j5-3f49",
+            "affectedVersions": "10.0.0 - 10.4.54|11.0.0 - 11.5.48|12.0.0 - 12.4.40|13.0.0 - 13.4.22|14.0.0 - 14.0.1",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-6c46-p6j5-3f49",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -827,16 +827,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Backend users who can use the redirects module and edit redirect records can read, create and change every redirect on the installation, not just those in the parts of the site they are allowed to manage. They can point any redirect to an outside address, for example a fake login page meant to trick visitors.",
-                    "urgency": "Plan this update soon if backend users with access to the redirects module are limited to certain parts of the site or are not fully trusted; if only full administrators manage redirects, it can go into the next regular update."
-                },
-                "de": {
-                    "plainImpact": "Backend-Benutzer, die das Weiterleitungs-Modul nutzen dürfen und Schreibrechte auf Weiterleitungen haben, können alle Weiterleitungen der Installation sehen, anlegen und ändern, auch für Seitenbereiche, für die sie eigentlich keine Rechte haben. So können sie Besucher auf beliebige fremde Seiten umleiten, etwa auf gefälschte Seiten, die Zugangsdaten abgreifen.",
-                    "urgency": "Zeitnah einplanen, wenn Backend-Benutzer mit eingeschränkten Seitenbereichen Zugriff auf das Weiterleitungs-Modul haben; haben nur Administratoren oder voll vertrauenswürdige Redakteure diesen Zugriff, ist das Risiko gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-1xq1-yw5z-ygvg",
@@ -844,9 +835,9 @@
             "package": "typo3/cms-extensionmanager",
             "optional": true,
             "severity": "high",
-            "title": "TYPO3 Extension Manager Module vulnerable to Cross-Site Request Forgery",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-4g52-pq8j-6qv5",
+            "title": "Cross-Site Request Forgery in Extension Manager Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-4g52-pq8j-6qv5",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -859,16 +850,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, the site can be made to download and install outside extensions from the public extension repository without the user meaning to. In the worst case, this lets an attacker run their own code on the server.",
-                    "urgency": "Schedule this soon, since one click on a link in an email by a logged-in backend user is enough. The risk from simply visiting a bad website applies only if the backend's check of where a request comes from is switched off and its cookie protection is relaxed."
-                },
-                "de": {
-                    "plainImpact": "Wer im Verwaltungsbereich angemeldet ist und auf einen präparierten Link klickt, löst damit unbemerkt Aktionen in der Erweiterungsverwaltung aus. So können Angreifer fremde Erweiterungen aus dem offiziellen Verzeichnis herunterladen und installieren lassen und im schlimmsten Fall eigenen Programmcode auf dem Server ausführen.",
-                    "urgency": "Bald einplanen, denn ein angemeldeter Redakteur muss nur einen Link etwa aus einer E-Mail öffnen. Über fremde Webseiten klappt der Angriff nur, wenn die Prüfung der Herkunftsseite abgeschaltet ist und die Cookie-Einstellung für den Verwaltungsbereich zu locker gesetzt ist."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-27mn-p368-8rxc",
@@ -935,9 +917,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "high",
-            "title": "TYPO3 Allows Privilege Escalation to System Maintainer",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30|>=11.0.0,<=11.5.43|>=10.4.0,<=10.4.49",
-            "link": "https://github.com/advisories/GHSA-6frx-j292-c844",
+            "title": "Privilege Escalation to System Maintainer",
+            "affectedVersions": "10.4.0 - 10.4.49|11.0.0 - 11.5.43|12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-6frx-j292-c844",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -950,16 +932,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A backend user who already has an administrator account can give themselves system maintainer rights. Those are the highest rights in the installation, which administrators are normally not meant to have.",
-                    "urgency": "Schedule this soon if the site has administrator accounts that are deliberately kept without system maintainer rights; if every administrator is already a system maintainer, there is nothing extra to gain."
-                },
-                "de": {
-                    "plainImpact": "Ein Backend-Benutzer mit Administratorrechten kann sich selbst die Rechte eines System-Maintainers geben, obwohl ihm diese nicht zugeteilt wurden. Damit erhält er Zugriff auf Bereiche und Einstellungen, die nur System-Maintainern vorbehalten sind.",
-                    "urgency": "Zeitnah einplanen, wenn es Administratoren gibt, die bewusst keine System-Maintainer sind; ein Angreifer braucht dafür ein gültiges Administratorkonto."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-2yr3-by9d-r1gh",
@@ -1005,7 +978,7 @@
             "optional": false,
             "severity": "medium",
             "title": "TYPO3-CORE-SA-2026-014: Broken Access Control in Clipboard",
-            "affectedVersions": "<10.4.57|>=11.0.0,<11.5.51|>=12.0.0,<12.4.46|>=13.0.0,<13.4.31|>=14.0.0,<14.3.3|>=14.0.0,<14.3.3|>=13.0.0,<13.4.31|>=12.0.0,<12.4.46|>=11.0.0,<11.5.51|<10.4.57",
+            "affectedVersions": "<10.4.57|11.0.0 - 11.5.50|12.0.0 - 12.4.45|13.0.0 - 13.4.30|14.0.0 - 14.3.2|<10.4.57|>=11.0.0,<11.5.51|>=12.0.0,<12.4.46|>=13.0.0,<13.4.31|>=14.0.0,<14.3.3",
             "link": "https://typo3.org/security/advisory/typo3-core-sa-2026-014",
             "affected": {
                 "14": {
@@ -1024,16 +997,7 @@
                     "fixedInElts": true
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A logged-in backend user can put records and files into the clipboard even when they are not allowed to see them. This lets them learn details about records and files their permissions should hide from them.",
-                    "urgency": "Plan this for the next regular update if several people with different permission levels work in the backend. If only fully trusted users have backend access, the risk is small."
-                },
-                "de": {
-                    "plainImpact": "Angemeldete Backend-Benutzer können beliebige Datensätze und Dateien in die Zwischenablage von TYPO3 legen, auch wenn sie diese gar nicht sehen dürfen. So erfahren sie Dinge über Inhalte und Dateien, für die sie keine Leserechte haben.",
-                    "urgency": "Zeitnah einplanen, wenn es Backend-Benutzer mit eingeschränkten Rechten gibt; arbeiten nur voll berechtigte Administratoren im Backend, ist die Gefahr gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-3gg2-48j5-46ky",
@@ -1041,9 +1005,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 Potential Open Redirect via Parsing Differences",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47|>=9.0.0,<=9.5.48",
-            "link": "https://github.com/advisories/GHSA-2fx5-pggv-6jjr",
+            "title": "Potential Open Redirect via Parsing Differences",
+            "affectedVersions": "9.0.0 - 9.5.48|10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-2fx5-pggv-6jjr",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1056,16 +1020,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If custom code reads a web address from outside (for example from a link parameter) with TYPO3's address parser and checks which site it points to, a specially written address can pass that check but still lead somewhere else. Visitors can then be sent to a foreign site, or the server can be made to call addresses it should not.",
-                    "urgency": "Schedule this soon if your own or third-party code checks addresses supplied by visitors before redirecting to them or fetching them; otherwise it can go into the next regular update."
-                },
-                "de": {
-                    "plainImpact": "Wenn eigener Code eine von außen übergebene Adresse (etwa aus einem Link-Parameter) mit der TYPO3-Klasse für Adressen zerlegt und dann prüft, auf welchen Server sie zeigt, kann diese Prüfung ausgetrickst werden. Dann werden Besucher auf eine fremde Seite weitergeleitet, oder der Server ruft selbst eine Adresse auf, die er nicht aufrufen sollte.",
-                    "urgency": "Zeitnah einplanen, wenn eigene oder fremde Erweiterungen von außen kommende Adressen mit dieser Klasse zerlegen, den Server-Namen prüfen und die Adresse danach weiterverwenden; ohne solchen Code ist die Website nicht betroffen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-3p3s-8w1v-x6b3",
@@ -1100,9 +1055,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 vulnerable to Cross-Site Scripting in the ShowImageController",
-            "affectedVersions": ">=13.0.0,<=13.1.0|>=12.0.0,<=12.4.14|>=11.0.0,<=11.5.36|>=10.0.0,<=10.4.44|>=9.0.0,<=9.5.47",
-            "link": "https://github.com/advisories/GHSA-hw6c-6gwq-3m3m",
+            "title": "Cross-Site Scripting in ShowImageController",
+            "affectedVersions": "9.0.0 - 9.5.47|10.0.0 - 10.4.44|11.0.0 - 11.5.36|12.0.0 - 12.4.14|13.0.0 - 13.1.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-hw6c-6gwq-3m3m",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1115,16 +1070,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A backend user who can edit files can put code into a file's details, such as its title or description. That code then runs in the browser of anyone who opens the image through the full-size image view.",
-                    "urgency": "Schedule this with your next regular update; it only matters if backend users you do not fully trust can edit files, because a valid backend account with access to files is required."
-                },
-                "de": {
-                    "plainImpact": "Wer ein Konto im TYPO3-Backend hat und Dateien bearbeiten darf, kann in den Angaben zu einer Datei Code verstecken. Dieser Code läuft dann im Browser von jedem, der das Bild über die Bildanzeige von TYPO3 (die Seite, die ein Bild einzeln anzeigt) öffnet.",
-                    "urgency": "In einem der nächsten regulären Updates einplanen; dringender ist es nur, wenn Personen, denen Sie nicht voll vertrauen, Backend-Zugang mit Rechten auf Dateien haben."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-4m1f-m6bx-wtv1",
@@ -1202,8 +1148,8 @@
             "optional": false,
             "severity": "medium",
             "title": "TYPO3 CMS Allows Broken Access Control in Edit Document Controller",
-            "affectedVersions": ">=10.0.0,<=10.4.54|>=11.0.0,<=11.5.48|>=12.0.0,<=12.4.40|>=13.0.0,<=13.4.22|>=14.0.0,<=14.0.1",
-            "link": "https://github.com/advisories/GHSA-5j7q-wmh7-cqhg",
+            "affectedVersions": "10.0.0 - 10.4.54|11.0.0 - 11.5.48|12.0.0 - 12.4.40|13.0.0 - 13.4.22|14.0.0 - 14.0.1",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-5j7q-wmh7-cqhg",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -1221,16 +1167,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A backend user who may only edit some fields of a table can still fill in fields they are not allowed to touch when creating a new record. They do this by passing preset values along when the new record is opened.",
-                    "urgency": "Schedule this in a normal update cycle if backend users have restricted field permissions on tables they can write to; if all backend users are fully trusted or there are no such restrictions, the exposure is small."
-                },
-                "de": {
-                    "plainImpact": "Ein angemeldeter Backend-Benutzer kann beim Anlegen eines neuen Datensatzes Werte in Felder schreiben, die für ihn eigentlich gesperrt sind. Das betrifft nur Tabellen, in denen er ohnehin schon einige Felder bearbeiten darf.",
-                    "urgency": "Zeitnah einplanen, wenn es Backend-Benutzer mit eingeschränkten Feldrechten gibt, denen nicht voll vertraut wird; arbeiten nur Administratoren oder voll berechtigte Redakteure im Backend, ist die Gefahr gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-5h54-h95w-n92h",
@@ -1275,9 +1212,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "low",
-            "title": "TYPO3 Unverified Password Change for Backend Users",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30|>=11.0.0,<=11.5.43|>=10.0.0,<=10.4.49|>=9.0.0,<=9.5.50",
-            "link": "https://github.com/advisories/GHSA-3jrg-97f3-rqh9",
+            "title": "Unverified Password Change for Backend Users",
+            "affectedVersions": "9.0.0 - 9.5.50|10.0.0 - 10.4.49|11.0.0 - 11.5.43|12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-3jrg-97f3-rqh9",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1290,16 +1227,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "In the backend user management, an administrator can change their own password or another user's password without typing the current password. If someone gets hold of an admin's logged-in session, or finds one left open, they can set a new password without knowing the old one.",
-                    "urgency": "Low priority: include it in the next regular update, since it only matters if someone already has access to a logged-in administrator session."
-                },
-                "de": {
-                    "plainImpact": "Im Backend kann ein Administrator sein eigenes Passwort und die Passwörter anderer Benutzer ändern, ohne das aktuelle Passwort einzugeben. Wer an eine offene oder fremd übernommene Admin-Sitzung kommt, kann so Passwörter ändern und die echten Besitzer aussperren.",
-                    "urgency": "Geringe Dringlichkeit; im normalen Wartungszyklus einplanen, besonders wenn Admin-Sitzungen oft unbeaufsichtigt offen bleiben."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-6jfs-jhtj-72x7",
@@ -1344,9 +1272,9 @@
             "package": "typo3/cms-dashboard",
             "optional": true,
             "severity": "medium",
-            "title": "TYPO3 Cross-Site Request Forgery in Dashboard Module",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-qwx7-39pw-2mhr",
+            "title": "Cross-Site Request Forgery in Dashboard Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-qwx7-39pw-2mhr",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1359,16 +1287,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, someone else can change that user's dashboard setup without the user meaning to. The change is limited to the dashboard layout and its contents.",
-                    "urgency": "Plan this for a regular update; it only works if a backend user with an active login clicks a planted link. The risk is higher if the site has turned off the backend's check of where requests come from and relaxed its login cookie settings."
-                },
-                "de": {
-                    "plainImpact": "Ein Angreifer kann die Übersichtsseite (Dashboard) eines Redakteurs im Verwaltungsbereich verändern, ohne dass dieser es merkt. Dafür muss der Redakteur angemeldet sein und auf einen präparierten Link klicken, etwa aus einer E-Mail.",
-                    "urgency": "Mit normaler Priorität beim nächsten Wartungstermin einplanen, da nur die Dashboard-Einstellungen betroffen sind. Dringender wird es, wenn die Prüfung der Herkunft von Anfragen im Verwaltungsbereich abgeschaltet ist und die Cookie-Einstellung für den Verwaltungsbereich gelockert wurde, weil dann schon der Besuch einer manipulierten Webseite reicht."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-72zd-w89p-dd55",
@@ -1440,9 +1359,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "low",
-            "title": "TYPO3 vulnerable to an HTML Injection in the History Module",
-            "affectedVersions": ">=13.0.0,<=13.1.0",
-            "link": "https://github.com/advisories/GHSA-xjwx-78x7-q6jc",
+            "title": "HTML Injection in History Module",
+            "affectedVersions": "13.0.0 - 13.1.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-xjwx-78x7-q6jc",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1450,16 +1369,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone with a backend login can put their own markup into the history view of the backend, which changes what other editors see there. Scripts do not run because the browser's security rules block them, so the effect is limited to altered page content, such as misleading text or links.",
-                    "urgency": "Low priority: it only matters if you do not fully trust everyone who has a backend account, so include it in your next regular update."
-                },
-                "de": {
-                    "plainImpact": "Ein Backend-Benutzer kann im Verlaufs-Modul (Änderungsverlauf) eigenes HTML einfügen, das dann anderen Backend-Benutzern angezeigt wird. Das verändert die Anzeige der Seite; Skripte werden dabei durch die Sicherheitsregeln des Browsers nicht ausgeführt.",
-                    "urgency": "Beim nächsten regulären Update mit einplanen, denn ausnutzen kann das nur jemand mit einem gültigen Backend-Zugang."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-7w9w-389g-6rb9",
@@ -1467,9 +1377,9 @@
             "package": "typo3/cms-backend",
             "optional": false,
             "severity": "high",
-            "title": "The TYPO3 CMS Backend has Broken Authentication in Backend MFA",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30",
-            "link": "https://github.com/advisories/GHSA-744g-7qm9-hjh9",
+            "title": "Broken Authentication in Backend MFA",
+            "affectedVersions": "12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-744g-7qm9-hjh9",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1482,16 +1392,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone who already has a backend user's password can skip the second login step (the extra code from an app or device) and get into the backend anyway. This happens because not all backend pages check whether that second step was completed.",
-                    "urgency": "Act soon if backend users rely on the second login step for protection, since a stolen or guessed password is then enough to get in; if no one uses that second step, this changes nothing."
-                },
-                "de": {
-                    "plainImpact": "Wer das Passwort eines Backend-Benutzers kennt, kann die zweite Sicherheitsabfrage beim Login (zum Beispiel den Code aus einer App) überspringen. Er kommt dann trotzdem ins Backend, weil nicht alle Backend-Seiten prüfen, ob diese Abfrage bestanden wurde.",
-                    "urgency": "Bald einplanen, wenn Backend-Benutzer die zweite Sicherheitsabfrage beim Login nutzen, denn sie schützt dann nicht mehr vor gestohlenen Passwörtern; ohne diese Abfrage ändert sich am Schutz nichts."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-7z6t-ctq9-9wk4",
@@ -1564,8 +1465,8 @@
             "optional": false,
             "severity": "low",
             "title": "Information Disclosure due to Out-of-scope Site Resolution",
-            "affectedVersions": ">=12.0.0,<12.4.4|>=11.0.0,<11.5.30|>=10.0.0,<10.4.39|>=9.4.0,<9.5.42",
-            "link": "https://github.com/advisories/GHSA-jq6g-4v5m-wm9r",
+            "affectedVersions": "9.4.0 - 9.5.41|10.0.0 - 10.4.38|11.0.0 - 11.5.29|12.0.0 - 12.4.3",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-jq6g-4v5m-wm9r",
             "affected": {
                 "12": {
                     "from": "12.0.0",
@@ -1573,16 +1474,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "On installations that run several sites, a visitor can add page and language numbers to the address of a public site and get pages shown that belong to a different site, such as an internal one. This only reveals page content that the visitor was not supposed to reach through that site.",
-                    "urgency": "Include this in the next regular update if the installation hosts more than one site, especially internal sites alongside public ones; single-site installations are not affected by this scenario."
-                },
-                "de": {
-                    "plainImpact": "Bei Installationen mit mehreren Websites kann ein Besucher über die öffentliche Website Inhalte einer anderen Website anzeigen lassen, etwa einer internen. Dazu muss er nur die Werte für die Seitennummer (id) und die Sprache (L) in der Adresse ändern und durchprobieren.",
-                    "urgency": "Das betrifft nur Installationen mit mehreren Websites, von denen eine nicht öffentlich sein soll; dann beim nächsten regulären Update einplanen, sonst ist es kaum relevant."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-8vkj-4d3h-x586",
@@ -1590,9 +1482,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 vulnerable to Cross-Site Scripting in the Form Manager Module",
-            "affectedVersions": ">=13.0.0,<=13.1.0|>=12.0.0,<=12.4.14|>=11.0.0,<=11.5.36|>=10.0.0,<=10.4.44|>=9.0.0,<=9.5.47",
-            "link": "https://github.com/advisories/GHSA-v6mw-h7w6-59w3",
+            "title": "Cross-Site Scripting in Form Manager Module",
+            "affectedVersions": "9.0.0 - 9.5.47|10.0.0 - 10.4.44|11.0.0 - 11.5.36|12.0.0 - 12.4.14|13.0.0 - 13.1.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-v6mw-h7w6-59w3",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1605,16 +1497,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A logged-in backend user with access to the form module can put code into the form manager that then runs in the browser of other backend users who open it.",
-                    "urgency": "Plan this for the next regular update; it only matters if backend users you do not fully trust have access to the form module."
-                },
-                "de": {
-                    "plainImpact": "Jemand mit einem Backend-Zugang und Zugriff auf das Formular-Modul kann dort Code einschleusen, der dann im Browser anderer Backend-Benutzer ausgeführt wird, die dieses Modul öffnen.",
-                    "urgency": "Zeitnah einplanen, wenn Backend-Benutzer Zugriff auf das Formular-Modul haben, denen Sie nicht voll vertrauen; ohne solche Zugänge ist die Gefahr gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-957f-x856-svyv",
@@ -1654,9 +1537,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "high",
-            "title": "TYPO3 vulnerable to Improper Access Control Persisting File Abstraction Layer Entities via Data Handler",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-rj3x-wvc6-5j66",
+            "title": "Improper Access Control Persisting File Abstraction Layer Entities via Data Handler",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-rj3x-wvc6-5j66",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1669,16 +1552,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A logged-in backend user can create file records directly and point them at files in the public web folder that lie outside the configured file storages. That lets them read the names and contents of those files, even without permission to access them.",
-                    "urgency": "Schedule this soon if the site has backend users you do not fully trust; it requires a valid backend account, so sites with only a few trusted editors are less exposed."
-                },
-                "de": {
-                    "plainImpact": "Ein angemeldeter Backend-Benutzer kann Dateien im öffentlichen Webverzeichnis ansprechen, die außerhalb der eingerichteten Dateispeicher liegen, und so deren Dateinamen und Inhalte auslesen. Das geht auch dann, wenn er auf diese Dateien eigentlich keinen Zugriff haben sollte.",
-                    "urgency": "Bald einplanen, vor allem wenn es Backend-Benutzer gibt, denen nicht voll vertraut wird; ohne gültiges Backend-Konto lässt sich die Lücke nicht ausnutzen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-9vjc-5m3y-9mrq",
@@ -1688,7 +1562,7 @@
             "severity": "low",
             "title": "Denial of Service in TYPO3 Bookmark Toolbar",
             "affectedVersions": ">=12.0.0,<12.4.21|>=13.0.0,<13.3.1",
-            "link": "https://github.com/advisories/GHSA-ffcv-v6pw-qhrp",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-ffcv-v6pw-qhrp",
             "affected": {
                 "12": {
                     "from": "12.0.0",
@@ -1718,9 +1592,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "low",
-            "title": "TYPO3 Allows Information Disclosure via DBAL Restriction Handling",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30|>=11.0.0,<=11.5.43|>=10.0.0,<=10.4.49|>=9.0.0,<=9.5.50",
-            "link": "https://github.com/advisories/GHSA-x8pv-fgxp-8v3x",
+            "title": "Information Disclosure via DBAL Restriction Handling",
+            "affectedVersions": "9.0.0 - 9.5.50|10.0.0 - 10.4.49|11.0.0 - 11.5.43|12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-x8pv-fgxp-8v3x",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1733,16 +1607,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "When a database query reads from several tables at once, the check for which logged-in website visitors may see a record is only applied to the last table. Records from the other tables in that query can then be shown to visitors who should not see them.",
-                    "urgency": "Include this in your next regular update; it only matters if the site restricts content to certain frontend user groups and uses code, such as custom extensions, that queries several tables in one database query."
-                },
-                "de": {
-                    "plainImpact": "Wenn eine Datenbankabfrage mehrere Tabellen verbindet, prüft das System die Rechte von Website-Benutzern nur für die letzte Tabelle. Daten aus den anderen Tabellen der Abfrage können so Besuchern angezeigt werden, die sie eigentlich nicht sehen dürfen.",
-                    "urgency": "Beim nächsten regulären Update einplanen; früher nur, wenn eigene oder fremde Erweiterungen Abfragen über mehrere Tabellen stellen, deren Inhalte auf bestimmte Benutzergruppen beschränkt sind."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-bs5s-5x8g-skvh",
@@ -1952,9 +1817,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 Install Tool vulnerable to Information Disclosure of Encryption Key",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-h47m-3f78-qp9g",
+            "title": "Information Disclosure of Encryption Key in TYPO3 Install Tool",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-h47m-3f78-qp9g",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -1967,16 +1832,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "The Install Tool showed the site's secret key in plain text in its editing forms. Someone who can see it can use it to create valid check values, so the site accepts request parameters from them as genuine.",
-                    "urgency": "Plan this for a regular update cycle; it only matters if someone untrusted has, or could get, an administrator account with system maintainer rights."
-                },
-                "de": {
-                    "plainImpact": "Im Install Tool wurde der geheime Schlüssel der Installation offen in den Bearbeitungsformularen angezeigt. Wer ihn kennt, kann selbst Prüfwerte erzeugen, mit denen TYPO3 sonst erkennt, ob Werte in einer Anfrage echt und unverändert sind.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen, denn ausnutzen kann das nur jemand mit einem Administrator-Konto, das zusätzlich die Rechte eines Systemverwalters hat."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-d6n7-kcg3-2nsp",
@@ -2122,9 +1978,9 @@
             "package": "typo3/cms-backend",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 CMS has Broken Access Control in Backend API",
-            "affectedVersions": "<10.4.57|>=11.0.0,<11.5.51|>=12.0.0,<12.4.46|>=13.0.0,<13.4.31|>=14.0.0,<14.3.3|>=14.0.0,<14.3.3|>=13.0.0,<13.4.31|>=12.0.0,<12.4.46|>=11.0.0,<11.5.51|<10.4.57",
-            "link": "https://github.com/advisories/GHSA-2j54-93q2-3hjq",
+            "title": "TYPO3 CMS - Broken Access Control in Backend API",
+            "affectedVersions": "<10.4.57|11.0.0 - 11.5.50|12.0.0 - 12.4.45|13.0.0 - 13.4.30|14.0.0 - 14.3.2|<10.4.57|>=11.0.0,<11.5.51|>=12.0.0,<12.4.46|>=13.0.0,<13.4.31|>=14.0.0,<14.3.3",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-2j54-93q2-3hjq",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -2142,16 +1998,7 @@
                     "fixedInElts": true
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A logged-in backend user can read information about files they are not allowed to access, such as files outside their own file areas or storages. This works through several backend routes that do not check that user's file permissions.",
-                    "urgency": "Schedule this in your next regular update, sooner if backend users with limited file access should not see details about other files; sites with only fully trusted backend users are less exposed."
-                },
-                "de": {
-                    "plainImpact": "Angemeldete Backend-Benutzer können über einige Schnittstellen des Backends Angaben zu Dateien abrufen, auf die sie eigentlich keinen Zugriff haben, also Dateien außerhalb ihrer freigegebenen Ordner oder Speicherorte. Abrufbar sind dabei die Angaben zu den Dateien, laut Beschreibung nicht die Dateien selbst.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen; wichtiger wird es, wenn viele oder nicht voll vertrauenswürdige Personen einen Backend-Zugang mit eingeschränkten Dateirechten haben."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-gn27-rg5s-pdr4",
@@ -2191,9 +2038,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 vulnerable to Improper Access Control of Resources Referenced by t3:// URI Scheme",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-wf85-8hx9-gj7c",
+            "title": "Improper Access Control of Resources Referenced by t3:// URI Scheme",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-wf85-8hx9-gj7c",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2206,16 +2053,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A logged-in backend user can use TYPO3's internal link format (links starting with t3://) to reach files, folders, pages and records they are not allowed to access. Records are only affected if a matching link setup is configured.",
-                    "urgency": "Plan this update in your next regular cycle; it only matters if people you do not fully trust have backend accounts, because a valid backend login is required."
-                },
-                "de": {
-                    "plainImpact": "Ein angemeldeter Backend-Benutzer kann über interne TYPO3-Links (beginnend mit „t3://“) auf Dateien, Ordner und Seiten zugreifen, für die er keine Rechte hat. Bei Datensätzen geht das nur, wenn für sie eine passende Link-Konfiguration eingerichtet ist.",
-                    "urgency": "Zeitnah einplanen, wenn es Backend-Benutzer mit eingeschränkten Rechten gibt, denen Sie nicht voll vertrauen. Ohne gültiges Backend-Konto ist diese Lücke nicht ausnutzbar."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-hf64-fs5s-6k3h",
@@ -2224,7 +2062,7 @@
             "optional": false,
             "severity": "high",
             "title": "TYPO3-CORE-SA-2026-021: Broken Access Control in Backend and Install Tool",
-            "affectedVersions": ">=13.0.0,<13.4.34|>=13.0.0,<13.4.34|>=14.0.0,<14.3.6",
+            "affectedVersions": "13.0.0 - 13.4.33|14.0.0 - 14.3.5|>=13.0.0,<13.4.34|>=14.0.0,<14.3.6",
             "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-021",
             "affected": {
                 "14": {
@@ -2240,12 +2078,12 @@
             },
             "explanation": {
                 "en": {
-                    "plainImpact": "A check that should only let the backend and the Install Tool accept requests coming from themselves stopped working, so any page on the site's own domains is now trusted too. Someone who manages to run their own script on such a page can make the browser of a logged-in editor or administrator perform backend and Install Tool actions with that person's rights.",
-                    "urgency": "Schedule this soon, since it turns any flaw that lets someone run code on a page of your site into control over the backend. The risk is highest if those domains host content or extensions where others could inject code."
+                    "plainImpact": "A check meant to accept backend and Install Tool requests only from the backend itself no longer works, so any script running on the site's own domains, such as a frontend page, can send them. Someone who manages to run code on one of those pages can act in the backend or Install Tool with the rights of a logged-in user who visits it.",
+                    "urgency": "Schedule this soon, since it removes a safeguard against attacks on backend users. It matters most if any page on the site's domains could let outsiders run their own code there."
                 },
                 "de": {
-                    "plainImpact": "Eine alte Schutzprüfung greift nicht mehr: Das Backend und das Installationswerkzeug nehmen Anfragen von jeder Seite auf den eigenen Domains an, auch von normalen Webseiten. Wer dort eigenen Programmcode ausführen kann, kann damit im Namen eines angemeldeten Redakteurs oder Administrators Aktionen im Backend auslösen.",
-                    "urgency": "Bald einplanen, vor allem wenn auf den eigenen Domains fremder Code laufen könnte, etwa durch eine andere Lücke oder eingebundene Skripte. Die Lücke wirkt nur zusammen mit einer solchen Möglichkeit und einem angemeldeten Benutzer."
+                    "plainImpact": "Eine Schutzprüfung im Backend und im Installationswerkzeug greift nicht mehr, weil jede Seite der eigenen Domain als vertrauenswürdige Herkunft gilt. Wer eigenen Code auf einer Seite der Website ausführen kann, kann damit im Namen eines angemeldeten Redakteurs oder Administrators Aktionen im Backend und im Installationswerkzeug auslösen.",
+                    "urgency": "Zeitnah einplanen, besonders wenn sich Redakteure oder Administratoren auf derselben Domain anmelden, über die auch die öffentlichen Seiten laufen. Ausnutzbar ist das nur, wenn ein Angreifer zusätzlich eigenen Code auf einer dieser Seiten zum Laufen bringen kann, etwa über eine weitere Lücke."
                 }
             }
         },
@@ -2310,8 +2148,8 @@
             "optional": false,
             "severity": "high",
             "title": "TYPO3 CMS Stores Cleartext Password in User Settings Module",
-            "affectedVersions": "=14.2.0",
-            "link": "https://github.com/advisories/GHSA-xvv6-p4wf-mvx7",
+            "affectedVersions": "14.2.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-xvv6-p4wf-mvx7",
             "affected": {
                 "14": {
                     "from": "14.2.0",
@@ -2319,16 +2157,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "When a backend user changes their password in their personal user settings, the new password is also saved in readable form in the database, next to their display settings. Anyone who can read the backend user table, for example through a database copy or backup, can see these passwords.",
-                    "urgency": "Act soon if the site ran this release and backend users changed their password in their user settings during that time, because those stored passwords stay readable in the database until they are removed; if no one changed their password there, nothing was stored."
-                },
-                "de": {
-                    "plainImpact": "Wenn ein Backend-Benutzer sein Passwort in den eigenen Benutzereinstellungen ändert, wird es unverschlüsselt in der Datenbank gespeichert, zusammen mit den Anzeige-Einstellungen. Wer Zugriff auf die Datenbank oder ein Backup davon hat, kann diese Passwörter direkt lesen.",
-                    "urgency": "Zeitnah handeln, wenn die Seite mit genau dieser Version lief und Benutzer dort ihr Passwort in den Benutzereinstellungen geändert haben; dann sollten auch die betroffenen Passwörter geändert und die gespeicherten Klartext-Daten entfernt werden."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-jbhx-knzt-5y6m",
@@ -2336,9 +2165,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 Backend Forms vulnerable to Information Disclosure of Hashed Passwords",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-38r2-5695-334w",
+            "title": "Information Disclosure of Hashed Passwords in TYPO3 Backend Forms",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-38r2-5695-334w",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2351,16 +2180,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "The stored, scrambled form of user passwords was shown inside the backend editing forms. A logged-in backend user could copy it and try huge numbers of guesses offline until the real password is found.",
-                    "urgency": "Plan this update in your next regular cycle, sooner if many people have backend accounts or not all of them are fully trusted, since only someone with a valid backend login can use this."
-                },
-                "de": {
-                    "plainImpact": "Im Bearbeitungsformular des TYPO3-Backends wird die verschlüsselte Form von Passwörtern mit ausgegeben. Ein angemeldeter Backend-Benutzer kann diese abgreifen und durch massenhaftes Ausprobieren das echte Passwort herausfinden.",
-                    "urgency": "Zeitnah einplanen, wenn es viele oder nicht voll vertrauenswürdige Backend-Benutzer gibt, denn ausnutzen kann das nur, wer ein gültiges Backend-Konto hat."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-jp7z-h3vv-yr4s",
@@ -2396,8 +2216,8 @@
             "optional": true,
             "severity": "high",
             "title": "TYPO3 CMS Allows Broken Access Control in Recycler Module",
-            "affectedVersions": ">=10.0.0,<=10.4.54|>=11.0.0,<=11.5.48|>=12.0.0,<=12.4.40|>=13.0.0,<=13.4.22|>=14.0.0,<=14.0.1",
-            "link": "https://github.com/advisories/GHSA-p52w-7rhw-9m67",
+            "affectedVersions": "10.0.0 - 10.4.54|11.0.0 - 11.5.48|12.0.0 - 12.4.40|13.0.0 - 13.4.22|14.0.0 - 14.0.1",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-p52w-7rhw-9m67",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -2415,16 +2235,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A backend user who can open the recycler module can permanently delete records from any table the system manages, even tables they are not allowed to touch. This can wipe important site data and take the website offline.",
-                    "urgency": "Schedule this soon if any backend users who are not fully trusted have access to the recycler module; if only trusted administrators can use it, the exposure is limited."
-                },
-                "de": {
-                    "plainImpact": "Backend-Benutzer mit Zugriff auf das Papierkorb-Modul können Daten aus jeder Datenbanktabelle des Systems endgültig löschen, auch aus Tabellen, für die sie keine Rechte haben. Damit lassen sich wichtige Inhalte der Website zerstören, sodass die Website nicht mehr nutzbar ist.",
-                    "urgency": "Bald einplanen, wenn Backend-Benutzer ohne volle Rechte Zugriff auf das Papierkorb-Modul haben; ohne solche Benutzer ist das Risiko gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-mjqj-t7m3-nkyp",
@@ -2432,9 +2243,9 @@
             "package": "typo3/cms-indexed-search",
             "optional": true,
             "severity": "medium",
-            "title": "TYPO3 Indexed Search Module vulnerable to Cross-Site Request Forgery",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-7r5q-4qgx-v545",
+            "title": "Cross-Site Request Forgery in Indexed Search Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-7r5q-4qgx-v545",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2447,16 +2258,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, someone else can make the site delete entries in the Indexed Search module without the user meaning to. The user only has to click the link, for example one sent by email.",
-                    "urgency": "Schedule this soon if the site uses the Indexed Search module and editors are logged into the backend. The risk is higher if the backend's check of where a request comes from is turned off and its login cookie is set to be sent from other sites."
-                },
-                "de": {
-                    "plainImpact": "Ein Angreifer kann einen angemeldeten Redakteur dazu bringen, über einen präparierten Link ungewollt Einträge im Suchindex-Modul des Backends zu löschen. Der Redakteur merkt davon nichts, die Aktion läuft mit seinen Rechten.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen, wenn die Erweiterung für die interne Suche genutzt wird. Es braucht einen angemeldeten Backend-Nutzer, der einen fremden Link öffnet; über manipulierte Webseiten geht es nur, wenn die Herkunftsprüfung für Backend-Anfragen abgeschaltet und die Cookie-Einstellung des Backends gelockert ist."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-npmp-rd1w-2fyt",
@@ -2528,9 +2330,9 @@
             "package": "typo3/cms-form",
             "optional": true,
             "severity": "medium",
-            "title": "TYPO3 Form Framework Module vulnerable to Cross-Site Request Forgery",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-ww7h-g2qf-7xv6",
+            "title": "Cross-Site Request Forgery in Form Framework Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-ww7h-g2qf-7xv6",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2543,16 +2345,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, someone else can make the backend change or delete saved forms in the Form module without the user noticing.",
-                    "urgency": "Plan this for the next regular update if editors use the Form module. The risk is higher when backend users might click links from emails, or when the referrer check is turned off and the backend cookie setting is \"lax\" or \"none\"."
-                },
-                "de": {
-                    "plainImpact": "Ein Angreifer kann einen eingeloggten Backend-Benutzer dazu bringen, über einen präparierten Link ungewollt gespeicherte Formulare zu ändern oder zu löschen. Dafür muss der Benutzer gerade im Backend angemeldet sein und den Link öffnen, etwa aus einer E-Mail.",
-                    "urgency": "Zeitnah einplanen, wenn Redakteure das Formular-Modul im Backend nutzen; über manipulierte Webseiten klappt der Angriff nur, wenn die Referrer-Prüfung im Backend ausgeschaltet ist und das Backend-Cookie auf „lax“ oder „none“ steht, über Links etwa in E-Mails dagegen auch ohne diese Einstellungen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-p95h-d713-w1tb",
@@ -2629,9 +2422,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "high",
-            "title": "TYPO3 Install Tool vulnerable to Code Execution",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-5w2h-59j3-8x5w",
+            "title": "Code Execution in TYPO3 Install Tool",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-5w2h-59j3-8x5w",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2644,16 +2437,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone with an administrator account that also has system maintainer rights can enter their own commands in the Install Tool settings that hold the paths to server programs. Those commands then run on the server.",
-                    "urgency": "Schedule this soon; the risk depends on who holds administrator accounts with system maintainer rights and how well those accounts are protected, since nobody without such an account can use this."
-                },
-                "de": {
-                    "plainImpact": "Im Install Tool gibt es mehrere Einstellungen für den Pfad zu Systemprogrammen. Wer dort Zugriff hat, kann darüber eigene Befehle auf dem Server ausführen lassen.",
-                    "urgency": "Zeitnah einplanen, wenn es Backend-Konten mit Administrator- und Systemverwalter-Rechten gibt, die nicht voll vertrauenswürdig sind oder deren Zugang gestohlen werden könnte; nur solche Konten können die Lücke nutzen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-pz1k-khnw-3j7j",
@@ -2730,9 +2514,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 Allows Unrestricted File Upload in File Abstraction Layer",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30|>=11.0.0,<=11.5.43|>=10.0.0,<=10.4.49|>=9.0.0,<=9.5.50",
-            "link": "https://github.com/advisories/GHSA-9hq9-cr36-4wpj",
+            "title": "Unrestricted File Upload in File Abstraction Layer",
+            "affectedVersions": "9.0.0 - 9.5.50|10.0.0 - 10.4.49|11.0.0 - 11.5.43|12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-9hq9-cr36-4wpj",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2745,16 +2529,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Backend users can upload any kind of file, including programs for desktop computers or files whose name does not match their real content. These files cannot run on the web server, but virus scanners or other outside services may flag the site and block visitors, hurting its availability and reputation.",
-                    "urgency": "Schedule this in a normal update cycle; it only matters if people can upload files through the backend file management. The risk is higher if many or less trusted editors have upload rights."
-                },
-                "de": {
-                    "plainImpact": "Wer im Redaktionsbereich Dateien hochladen darf, kann beliebige Dateiarten ablegen, etwa Programme für Windows oder Dateien, deren Endung nicht zum echten Inhalt passt. Diese Dateien laufen auf dem Server nicht, aber Virenscanner und ähnliche Prüfdienste können die Website deshalb als verdächtig melden oder für Besucher sperren.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen. Wichtiger wird es, wenn viele oder wenig vertrauenswürdige Personen im Redaktionsbereich Dateien hochladen dürfen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-q52p-kj6f-r4yz",
@@ -2762,9 +2537,9 @@
             "package": "typo3/cms-webhooks",
             "optional": true,
             "severity": "low",
-            "title": "TYPO3 CMS Webhooks Server Side Request Forgery",
-            "affectedVersions": ">=13.0.0,<=13.4.11|>=12.0.0,<=12.4.30",
-            "link": "https://github.com/advisories/GHSA-p4xx-m758-3hpx",
+            "title": "Server-Side Request Forgery via Webhooks",
+            "affectedVersions": "12.0.0 - 12.4.30|13.0.0 - 13.4.11",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-p4xx-m758-3hpx",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2777,16 +2552,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone with an administrator account in the backend can set up a webhook that makes the TYPO3 server send requests to the server itself or to other machines on the internal network that are normally not reachable from outside. The attacker does not get to see the answers to these requests.",
-                    "urgency": "Low priority: this only matters if the webhooks feature is installed and you do not fully trust everyone with an administrator backend account, so it can go into the next regular update."
-                },
-                "de": {
-                    "plainImpact": "Wer ein Administrator-Konto im Backend hat, kann über Webhooks den Server dazu bringen, Anfragen an interne Systeme zu schicken, etwa an den Server selbst oder an andere Dienste im lokalen Netz. Die Antworten sieht er dabei nicht, er kann diese Systeme aber erreichen, obwohl sie von außen sonst nicht erreichbar wären.",
-                    "urgency": "Das Update kann mit der nächsten regulären Wartung eingeplant werden, denn ein Angriff setzt ein Administrator-Konto im Backend voraus. Etwas mehr Gewicht hat es, wenn im lokalen Netz des Servers Dienste ohne eigenen Zugriffsschutz laufen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-rtck-8z1q-gn5s",
@@ -2795,8 +2561,8 @@
             "optional": false,
             "severity": "medium",
             "title": "TYPO3 CMS Allows Insecure Deserialization via Mailer File Spool",
-            "affectedVersions": ">=10.0.0,<=10.4.54|>=11.0.0,<=11.5.48|>=12.0.0,<=12.4.40|>=13.0.0,<=13.4.22|>=14.0.0,<=14.0.1",
-            "link": "https://github.com/advisories/GHSA-7vp9-x248-9vr9",
+            "affectedVersions": "10.0.0 - 10.4.54|11.0.0 - 11.5.48|12.0.0 - 12.4.40|13.0.0 - 13.4.22|14.0.0 - 14.0.1",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-7vp9-x248-9vr9",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -2814,16 +2580,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone who already has access to the server and can write files into the folder where TYPO3 queues outgoing emails can place a prepared file there. When TYPO3 sends the queued emails, it reads that file and runs the attacker's own code on the web server.",
-                    "urgency": "This only matters if emails are queued as files and a scheduler task or cron job sends that queue, and only if untrusted people can write to that folder on the server, so check that setup and plan the update in your next regular maintenance window."
-                },
-                "de": {
-                    "plainImpact": "Wer direkt auf dem Server Dateien in den Ordner schreiben kann, in dem TYPO3 wartende E-Mails ablegt, kann dort eine präparierte Datei hinterlegen. Beim Versenden der wartenden E-Mails liest TYPO3 diese Datei ein und führt dabei eigenen PHP-Code des Angreifers auf dem Webserver aus.",
-                    "urgency": "Zeitnah einplanen, wenn E-Mails in Dateien zwischengespeichert werden (Einstellung „transport_spool_type“ = „file“) und ein Planer-Task oder Cronjob den Befehl „mailer:spool:send“ ausführt; ohne diese Einstellung oder ohne fremde Nutzer mit Schreibzugriff auf diesen Ordner ist das Risiko gering."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-rwv7-ff55-f18g",
@@ -2954,9 +2711,9 @@
             "package": "typo3/cms-core",
             "optional": false,
             "severity": "medium",
-            "title": "TYPO3 vulnerable to an Uncontrolled Resource Consumption in the ShowImageController",
-            "affectedVersions": ">=13.0.0,<=13.1.0|>=12.0.0,<=12.4.14|>=11.0.0,<=11.5.36|>=10.0.0,<=10.4.44|>=9.0.0,<=9.5.47",
-            "link": "https://github.com/advisories/GHSA-36g8-62qv-5957",
+            "title": "Uncontrolled Resource Consumption in ShowImageController",
+            "affectedVersions": "9.0.0 - 9.5.47|10.0.0 - 10.4.44|11.0.0 - 11.5.36|12.0.0 - 12.4.14|13.0.0 - 13.1.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-36g8-62qv-5957",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -2969,16 +2726,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "Someone can call the image preview address of the site with changing values in one unprotected setting and make the server create any number of new thumbnail images. This uses up server resources such as disk space and processing time.",
-                    "urgency": "Schedule this in your next regular update; it affects any site running an affected version, because the image preview address is part of the core and can be called from outside."
-                },
-                "de": {
-                    "plainImpact": "Jemand kann über die Bildanzeige-Adresse (tx_cms_showpic) mit einem frei gewählten Wert für den Parameter „frame“ den Server dazu bringen, beliebig viele Vorschaubilder zu erzeugen. Das belastet den Server und füllt den Speicherplatz.",
-                    "urgency": "Bei der nächsten regulären Wartung einplanen; dringender, wenn die Bildanzeige über diese Adresse öffentlich erreichbar ist und der Server wenig Rechenleistung oder Speicherplatz hat."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-v3gm-s5dn-x7cy",
@@ -2986,9 +2734,9 @@
             "package": "typo3/cms-beuser",
             "optional": true,
             "severity": "medium",
-            "title": "TYPO3 Cross-Site Request Forgery in Backend User Module",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-6w4x-gcx3-8p7v",
+            "title": "Cross-Site Request Forgery in Backend User Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-6w4x-gcx3-8p7v",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3001,16 +2749,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, an attacker can make the Backend User Module act in that user's name without them noticing. This can start password resets for other backend users or log those users out.",
-                    "urgency": "Plan this for the next regular update. Act sooner if editors could be lured into clicking links, for example in emails, or if the site has \"security.backend.enforceReferrer\" turned off and \"BE/cookieSameSite\" set to \"lax\" or \"none\", because then simply visiting a manipulated website is also enough."
-                },
-                "de": {
-                    "plainImpact": "Wenn ein angemeldeter Backend-Benutzer auf einen präparierten Link klickt, kann ein Angreifer in seinem Namen im Modul „Backend-Benutzer“ das Zurücksetzen von Passwörtern anderer Backend-Benutzer auslösen oder deren Sitzungen beenden. Das Modul nimmt solche Änderungen auch über einen einfachen Link-Aufruf an.",
-                    "urgency": "Zeitnah einplanen, besonders wenn Redakteure Links aus E-Mails öffnen; über fremde Webseiten ist ein Angriff nur möglich, wenn die Einstellung „security.backend.enforceReferrer“ ausgeschaltet ist und „BE/cookieSameSite“ auf „lax“ oder „none“ steht."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-vbrn-fwpj-xmx5",
@@ -3087,9 +2826,9 @@
             "package": "typo3/cms-install",
             "optional": false,
             "severity": "low",
-            "title": "Information Disclosure in typo3/cms-install tool",
-            "affectedVersions": ">=12.2.0,<12.4.8",
-            "link": "https://github.com/advisories/GHSA-p2jh-95jg-2w55",
+            "title": "Information Disclosure in Install Tool",
+            "affectedVersions": "12.2.0 - 12.4.7",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-p2jh-95jg-2w55",
             "affected": {
                 "12": {
                     "from": "12.2.0",
@@ -3097,16 +2836,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "The login screen of the standalone install tool shows the full server folder path where the site keeps its temporary data. Anyone who can open that screen can read where the site's files are stored on the server.",
-                    "urgency": "Low priority: this only affects Composer-based installations where the install tool login screen can be reached, so include it in your next regular update."
-                },
-                "de": {
-                    "plainImpact": "Die Anmeldeseite des eigenständigen Install-Tools zeigt jedem Besucher den vollständigen Pfad des Ordners für Zwischendaten auf dem Server an (zum Beispiel /var/www/html/var/transient/). Damit erfährt ein Außenstehender, wie die Ordner auf dem Server aufgebaut sind.",
-                    "urgency": "Betrifft nur Installationen, die mit Composer eingerichtet wurden, und kann beim nächsten regulären Update mit erledigt werden; klassische Installationen ohne Composer sind nicht betroffen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-vz6p-3jbg-f6db",
@@ -3114,9 +2844,9 @@
             "package": "typo3/cms-belog",
             "optional": true,
             "severity": "medium",
-            "title": "TYPO3 Cross-Site Request Forgery in Log Module",
-            "affectedVersions": ">=13.0.0,<=13.4.2|>=12.0.0,<=12.4.24|>=11.0.0,<=11.5.41|>=10.0.0,<=10.4.47",
-            "link": "https://github.com/advisories/GHSA-cjfr-9f5r-3q93",
+            "title": "Cross-Site Request Forgery in Log Module",
+            "affectedVersions": "10.0.0 - 10.4.47|11.0.0 - 11.5.41|12.0.0 - 12.4.24|13.0.0 - 13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-cjfr-9f5r-3q93",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3129,16 +2859,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "If a logged-in backend user opens a prepared link, someone can make their account delete entries from the backend log without them noticing. The user must already be logged in to the backend when the link is opened.",
-                    "urgency": "Schedule this with your next regular update; the risk is higher if backend users may click links from emails. It also matters if the site has turned off the backend check of where a request comes from and allows its login cookie to be sent from other websites."
-                },
-                "de": {
-                    "plainImpact": "Ein Angreifer kann einen angemeldeten Backend-Benutzer dazu bringen, unbemerkt Einträge im Protokoll-Modul zu löschen. Dafür reicht es, dass der Benutzer einen präparierten Link öffnet, etwa aus einer E-Mail.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen; ein Angriff setzt voraus, dass ein Redakteur im Backend angemeldet ist und auf einen solchen Link hereinfällt. Über manipulierte Webseiten klappt das nur, wenn die Herkunftsprüfung für Backend-Aufrufe abgeschaltet ist und die Cookie-Einstellung des Backends Aufrufe von fremden Seiten zulässt."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-xxfm-2xcw-zytr",
@@ -3183,9 +2904,9 @@
             "package": "typo3/cms-install",
             "optional": false,
             "severity": "low",
-            "title": "TYPO3 Information Disclosure via Exception Handling/Logger",
-            "affectedVersions": "=13.4.2",
-            "link": "https://github.com/advisories/GHSA-38x7-cc6w-j27q",
+            "title": "Information Disclosure via Exception Handling/Logger",
+            "affectedVersions": "13.4.2",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-38x7-cc6w-j27q",
             "affected": {
                 "13": {
                     "from": "13.4.2",
@@ -3193,16 +2914,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "When the install tool password was stored with an incorrect hashing method, the password was written into the log in readable form. Anyone who can read those logs can see it.",
-                    "urgency": "Low priority, but update at the next regular maintenance. It only matters if the install tool password uses an incorrect hashing method; if so, also change that password and clean old log files."
-                },
-                "de": {
-                    "plainImpact": "Wenn das Passwort für das Installationswerkzeug mit einem falschen Verfahren verschlüsselt war, wurde es lesbar in die Protokolldateien geschrieben. Wer diese Protokolle lesen kann, erfährt so das Passwort.",
-                    "urgency": "Betrifft nur Seiten, bei denen das Passwort für das Installationswerkzeug mit einem falschen Verfahren verschlüsselt wurde. In dem Fall beim nächsten regulären Update einplanen und die Protokolle prüfen."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "PKSA-zz7z-6zsy-d2hc",
@@ -3211,8 +2923,8 @@
             "optional": false,
             "severity": "medium",
             "title": "Path Traversal in TYPO3 File Abstraction Layer Storages",
-            "affectedVersions": "=13.0.0|>=12.0.0,<=12.4.10|>=11.0.0,<=11.5.34|>=10.0.0,<=10.4.42|>=9.0.0,<=9.5.45|>=8.0.0,<=8.7.56",
-            "link": "https://github.com/advisories/GHSA-w6x2-jg8h-p6mp",
+            "affectedVersions": "8.0.0 - 8.7.56|9.0.0 - 9.5.45|10.0.0 - 10.4.42|11.0.0 - 11.5.34|12.0.0 - 12.4.10|13.0.0",
+            "link": "https://github.com/TYPO3/typo3/security/advisories/GHSA-w6x2-jg8h-p6mp",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3225,16 +2937,7 @@
                     "fixedInElts": false
                 }
             },
-            "explanation": {
-                "en": {
-                    "plainImpact": "A backend user with administrator rights can set up a file storage that reads and writes folders outside the project's own directory on the server. The system setting meant to stop this was ignored by the file handling.",
-                    "urgency": "Plan this for a regular update cycle; it only matters if administrator accounts could be misused or are held by people who should not reach files outside the project."
-                },
-                "de": {
-                    "plainImpact": "Ein Backend-Benutzer mit Administratorrechten kann einen Dateispeicher so einrichten, dass er auf Ordner außerhalb des Projektverzeichnisses auf dem Server zugreift. Die Systemeinstellung, die solche Zugriffe auf bestimmte Pfade begrenzen soll, wird dabei nicht beachtet.",
-                    "urgency": "Mit dem nächsten regulären Update einplanen; dringender nur, wenn Administratorkonten nicht vollständig vertrauenswürdig sind oder die Einstellung zur Begrenzung der Pfade bewusst zur Absicherung genutzt wird."
-                }
-            }
+            "explanation": null
         },
         {
             "id": "TYPO3-CORE-SA-2026-006",
@@ -3281,9 +2984,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "medium",
-            "title": "HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
-            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-jrf8-gvm4-7cgh",
+            "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-118514",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3312,9 +3015,9 @@
             "package": "symfony/mailer",
             "optional": false,
             "severity": "medium",
-            "title": "Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xx3c-qf5g-hc39",
+            "title": "CVE-2026-45068: Argument Injection in SendmailTransport via Dash-Prefixed Recipient Address",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45068",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3343,9 +3046,9 @@
             "package": "symfony/mime",
             "optional": false,
             "severity": "high",
-            "title": "Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-qpmx-3rfj-7rhv",
+            "title": "CVE-2026-45067: Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45067",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3374,9 +3077,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
-            "affectedVersions": "<5.4.57|>=6,<6.4.51|>=7,<7.4.24|>=8,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-wgv4-frv7-c8c5",
+            "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+            "link": "https://symfony.com/cve-2026-133754",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3405,9 +3108,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "high",
-            "title": "Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
-            "affectedVersions": "<5.4.50|>=6,<6.4.29|>=7,<7.3.7",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3rg7-wf37-54rm",
+            "title": "CVE-2025-64500: Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.50|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.29|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.3.7",
+            "link": "https://symfony.com/blog/cve-2025-64500-incorrect-parsing-of-path-info-can-lead-to-limited-authorization-bypass",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3425,14 +3128,76 @@
             "explanation": null
         },
         {
+            "id": "PKSA-3rbx-zm6m-g9fw",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "medium",
+            "title": "Malformed proxy URL can silently bypass the configured proxy in guzzlehttp/guzzle",
+            "affectedVersions": "<7.16.5|>=8.0.0,<8.5.4",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.13",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.13"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.41",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.41"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-3vmw-783p-b41f",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "low",
+            "title": "Response header lines misread as separate headers in guzzlehttp/guzzle",
+            "affectedVersions": "<7.17.4|>=8.0.0,<8.6.4",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-455j-x2ky-s2n8",
             "cve": "CVE-2026-135803",
             "package": "symfony/filesystem",
             "optional": false,
             "severity": "high",
-            "title": "Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-            "affectedVersions": ">=5.4.0,<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq",
+            "title": "CVE-2026-135803: Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
+            "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-135803",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3487,7 +3252,7 @@
             "optional": false,
             "severity": "medium",
             "title": "Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4qpf-57w4-m3wc",
             "affected": {
                 "14": {
@@ -3536,9 +3301,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "medium",
-            "title": "NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
-            "affectedVersions": "<5.4.57|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4q4p-2q78-phfx",
+            "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-133748",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3661,7 +3426,7 @@
             "optional": false,
             "severity": "low",
             "title": "XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true",
-            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5jff-8h8q-r5qx",
             "affected": {
                 "14": {
@@ -3691,9 +3456,9 @@
             "package": "symfony/mailer",
             "optional": false,
             "severity": "medium",
-            "title": "Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
-            "affectedVersions": ">=7.3,<7.4.24|>=8,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-c6x5-258c-g3f5",
+            "title": "CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
+            "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+            "link": "https://symfony.com/cve-2026-133755",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3716,9 +3481,9 @@
             "package": "symfony/expression-language",
             "optional": false,
             "severity": "high",
-            "title": "Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
-            "affectedVersions": ">=7.2.0,<7.4.24|>=8.0.0,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5vf6-gchv-cmcr",
+            "title": "CVE-2026-134791: Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
+            "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+            "link": "https://symfony.com/cve-2026-134791",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3741,9 +3506,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "YAML Parser Stack Exhaustion via Unbounded Recursion in Nested Blocks, Sequences, and Mappings",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-c2p3-7m5p-cv8x",
+            "title": "CVE-2026-45133: YAML Parser Stack Exhaustion via Unbounded Recursion in Nested Blocks, Sequences, and Mappings",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45133",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3772,9 +3537,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "low",
-            "title": "Open redirect via browser-sanitized URLs",
-            "affectedVersions": "<5.4.46|>=6,<6.4.14|>=7,<7.1.7",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-mrqx-rp3w-jpjp",
+            "title": "CVE-2024-50345: Open redirect via browser-sanitized URLs",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
+            "link": "https://symfony.com/cve-2024-50345",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3797,9 +3562,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: Unbounded response cookies risk denial of service",
+            "title": "Unbounded response cookies risk denial of service in guzzlehttp/guzzle",
             "affectedVersions": "<7.15.1",
-            "link": "https://github.com/advisories/GHSA-f283-ghqc-fg79",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f283-ghqc-fg79",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3828,9 +3593,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: Cookie Disclosure and Injection via IP-Address Domains",
+            "title": "Cookie Disclosure and Injection via IP-Address Domains in guzzlehttp/guzzle",
             "affectedVersions": "<7.12.3",
-            "link": "https://github.com/advisories/GHSA-g446-98w2-8p5w",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-g446-98w2-8p5w",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3859,9 +3624,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization",
-            "affectedVersions": "<5.4.53|>=6,<6.4.41|>=7,<7.4.13|>=8,<8.0.13",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-h5x3-xfc9-m39h",
+            "title": "CVE-2026-48784: UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.53|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.41|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.13|>=8.0.0,<8.0.13",
+            "link": "https://symfony.com/cve-2026-48784",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3921,9 +3686,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: Noncanonical cookie domain keeps subdomain scope",
-            "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
-            "link": "https://github.com/advisories/GHSA-f7vp-7xgx-4w4r",
+            "title": "Noncanonical cookie domain keeps subdomain scope in guzzlehttp/guzzle",
+            "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f7vp-7xgx-4w4r",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3952,9 +3717,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "YAML Parser ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-9frc-8383-795m",
+            "title": "CVE-2026-45305: YAML Parser ReDoS via Catastrophic Backtracking in Parser::cleanup() Regex",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45305",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3983,9 +3748,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: URI fragments disclosed in redirect Referer headers",
+            "title": "URI fragments disclosed in redirect Referer headers in guzzlehttp/guzzle",
             "affectedVersions": "<7.15.1",
-            "link": "https://github.com/advisories/GHSA-h95v-h523-3mw8",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-h95v-h523-3mw8",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4014,9 +3779,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "high",
-            "title": "Guzzle: Noncanonical host can bypass host-based checks",
-            "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
-            "link": "https://github.com/advisories/GHSA-v5mv-p594-2x33",
+            "title": "Noncanonical host can bypass host-based checks in guzzlehttp/guzzle",
+            "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-v5mv-p594-2x33",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4152,14 +3917,39 @@
             "explanation": null
         },
         {
+            "id": "PKSA-kv5x-nfzp-zykx",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "medium",
+            "title": "Reparsed URI string can bypass host-based checks in guzzlehttp/guzzle",
+            "affectedVersions": ">=8.0.0,<8.5.5",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-2g6w-c7gx-fxj8",
+            "affected": {
+                "14": {
+                    "from": "14.3.8",
+                    "fixedIn": "14.3.13",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.13"
+                },
+                "13": {
+                    "from": "13.4.36",
+                    "fixedIn": "13.4.41",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.41"
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-mfk7-7n9q-vfyt",
             "cve": "CVE-2026-135801",
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "low",
-            "title": "Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-            "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3h27-hjv7-fqjx",
+            "title": "CVE-2026-135801: Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
+            "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-135801",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4189,7 +3979,7 @@
             "optional": false,
             "severity": "high",
             "title": "Exponential and Quadratic Parse Times in the YAML Parser Let a Single Document Hold a Process",
-            "affectedVersions": "<5.4.56|>=6.0.0,<6.4.50|>=7.0.0,<7.4.23|>=8.0.0,<8.1.11",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-hwfg-qwvh-2wfx",
             "affected": {
                 "14": {
@@ -4220,7 +4010,7 @@
             "optional": false,
             "severity": "medium",
             "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
-            "affectedVersions": ">=7.2,<7.4.23|>=8,<8.1.11",
+            "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
             "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
             "affected": {
                 "14": {
@@ -4244,9 +4034,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
-            "affectedVersions": "<5.4.57|>=6,<6.4.51|>=7,<7.4.24|>=8,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-cpx6-mpfq-c6cr",
+            "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+            "link": "https://symfony.com/cve-2026-133746",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4275,9 +4065,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: Proxy-Authorization headers can be sent to origin servers",
+            "title": "Proxy-Authorization headers can be sent to origin servers in guzzlehttp/guzzle",
             "affectedVersions": "<7.14.2",
-            "link": "https://github.com/advisories/GHSA-94pj-82f3-465w",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-94pj-82f3-465w",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4301,14 +4091,45 @@
             "explanation": null
         },
         {
+            "id": "PKSA-qbjw-g7cw-56zd",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "low",
+            "title": "Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle",
+            "affectedVersions": ">=7.3.0,<7.17.1|>=8.0.0,<8.6.1",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-qgp8-6q73-5w6n",
             "cve": "CVE-2026-135802",
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "medium",
-            "title": "Generated URLs Can Point to a Host Chosen by the Client",
-            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5mx8-mwrp-5693",
+            "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
+            "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-135802",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4337,9 +4158,9 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Guzzle: Host-only cookie scope is not preserved",
+            "title": "Host-only cookie scope is not preserved in guzzlehttp/guzzle",
             "affectedVersions": "<7.15.1",
-            "link": "https://github.com/advisories/GHSA-wm3w-8rrp-j577",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-wm3w-8rrp-j577",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4388,14 +4209,45 @@
             "explanation": null
         },
         {
+            "id": "PKSA-ts7w-qjfc-3p2g",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "medium",
+            "title": "Malformed bracketed host can bypass host-based checks in guzzlehttp/guzzle",
+            "affectedVersions": "<7.16.3",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.8",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.13"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.36",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.41"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-v5yj-8nmz-sk2q",
             "cve": "CVE-2026-45304",
             "package": "symfony/yaml",
             "optional": false,
             "severity": "low",
-            "title": "YAML Parser Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-4qpc-3hr4-r2p4",
+            "title": "CVE-2026-45304: YAML Parser Exponential Memory Allocation via Recursive Collection-Alias Expansion (\"Billion Laughs\")",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45304",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4424,9 +4276,9 @@
             "package": "symfony/expression-language",
             "optional": false,
             "severity": "high",
-            "title": "Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
-            "affectedVersions": "<5.4.54|>=6,<6.4.48|>=7,<7.4.21|>=8,<8.1.9",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-7rpj-w9pf-39rr",
+            "title": "CVE-2026-109449: Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
+            "affectedVersions": ">=2.4.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.48|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.21|>=8.0.0,<8.1.0|>=8.1.0,<8.1.9",
+            "link": "https://symfony.com/cve-2026-109449",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4455,9 +4307,9 @@
             "package": "symfony/mailer",
             "optional": false,
             "severity": "medium",
-            "title": "Mailer's require_tls Can Be Bypassed by a Man in the Middle",
-            "affectedVersions": ">=7.3,<7.4.24|>=8,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-rxvg-83cq-mxm7",
+            "title": "CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle",
+            "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+            "link": "https://symfony.com/cve-2026-133751",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4506,14 +4358,45 @@
             "explanation": null
         },
         {
+            "id": "PKSA-w3q2-571g-f8mk",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "low",
+            "title": "URI fragments disclosed in stream handler request targets in guzzlehttp/guzzle",
+            "affectedVersions": "<7.16.3|>=8.0.0,<8.5.2",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.13",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.13"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.41",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.41"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-wtxr-p26d-nn42",
             "cve": "CVE-2026-45070",
             "package": "symfony/mime",
             "optional": false,
             "severity": "medium",
-            "title": "Email Header Injection via Non-Token Characters in Mime Parameter Names",
-            "affectedVersions": "<5.4.55|>=6,<6.4.49|>=7,<7.4.22|>=8,<8.1.10",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-vqc8-7275-q272",
+            "title": "CVE-2026-45070: Email Header Injection via Non-Token Characters in Mime Parameter Names",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.55|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.49|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.22|>=8.0.0,<8.1.0|>=8.1.0,<8.1.10",
+            "link": "https://symfony.com/cve-2026-45070",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4542,9 +4425,9 @@
             "package": "symfony/process",
             "optional": false,
             "severity": "high",
-            "title": "Command execution hijack on Windows with Process class",
-            "affectedVersions": "<5.4.46|>=6,<6.4.14|>=7,<7.1.7",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-qq5c-677p-737q",
+            "title": "CVE-2024-51736: Command execution hijack on Windows with Process class",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
+            "link": "https://symfony.com/cve-2024-51736",
             "affected": {
                 "13": {
                     "from": "13.3.0",
@@ -4561,9 +4444,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "high",
-            "title": "ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
-            "affectedVersions": ">=4.1.0,<5.4.54|>=6,<6.4.46|>=7,<7.4.19|>=8,<8.1.7",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-r925-mgvr-h9cc",
+            "title": "CVE-2026-108082: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header",
+            "affectedVersions": ">=5.4.1,<5.4.54|>=6.0.1,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.46|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.19|>=8.0.0,<8.1.0|>=8.1.0,<8.1.7",
+            "link": "https://symfony.com/cve-2026-108082",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4592,9 +4475,9 @@
             "package": "symfony/yaml",
             "optional": false,
             "severity": "high",
-            "title": "Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
-            "affectedVersions": "<5.4.54|>=6,<6.4.45|>=7,<7.4.18|>=8,<8.1.6",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-2v3c-qxhr-7vpv",
+            "title": "CVE-2026-109413: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Crash the Process",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.45|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.18|>=8.0.0,<8.1.0|>=8.1.0,<8.1.6",
+            "link": "https://symfony.com/cve-2026-109413",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4654,9 +4537,9 @@
             "package": "symfony/http-foundation",
             "optional": false,
             "severity": "medium",
-            "title": "IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient",
-            "affectedVersions": ">=6.4,<6.4.41|>=7.0,<7.4.13|>=8.0,<8.0.13",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-38cx-cq6f-5755",
+            "title": "CVE-2026-48736: IpUtils::PRIVATE_SUBNETS Omits IPv6 Transition Forms (6to4, NAT64, Teredo, IPv4-compatible): SSRF Bypass in NoPrivateNetworkHttpClient",
+            "affectedVersions": ">=6.4.0,<6.4.41|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.13|>=8.0.0,<8.0.13",
+            "link": "https://symfony.com/cve-2026-48736",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4685,9 +4568,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-            "affectedVersions": "<5.4.56|>=6,<6.4.50|>=7,<7.4.23|>=8,<8.1.11",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xqw3-x93m-887x",
+            "title": "CVE-2026-118516: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+            "affectedVersions": ">=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+            "link": "https://symfony.com/cve-2026-118516",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4716,9 +4599,9 @@
             "package": "symfony/routing",
             "optional": false,
             "severity": "medium",
-            "title": "UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-72xp-p242-47p9",
+            "title": "CVE-2026-45065: UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45065",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4747,9 +4630,9 @@
             "package": "symfony/cache",
             "optional": false,
             "severity": "medium",
-            "title": "SQL Injection in PdoAdapter::doClear() via Unsanitized $prefix",
-            "affectedVersions": "<5.4.52|>=6,<6.4.40|>=7,<7.4.12|>=8,<8.0.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6qh9-h6wf-jgqc",
+            "title": "CVE-2026-45073: SQL Injection in PdoAdapter::doClear() via Unsanitized $prefix",
+            "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+            "link": "https://symfony.com/cve-2026-45073",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4778,9 +4661,9 @@
             "package": "symfony/expression-language",
             "optional": false,
             "severity": "high",
-            "title": "Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
+            "title": "CVE-2026-133760: Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
             "affectedVersions": ">=5.4.54,<5.4.57|>=6.4.48,<6.4.51|>=7.4.21,<7.4.24|>=8.1.9,<8.1.12",
-            "link": "https://github.com/symfony/symfony/security/advisories/GHSA-fvvg-g68p-p6q9",
+            "link": "https://symfony.com/cve-2026-133760",
             "affected": {
                 "14": {
                     "from": "14.3.10",

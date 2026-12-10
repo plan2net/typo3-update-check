@@ -602,16 +602,16 @@
         }
     },
     "PKSA-hf64-fs5s-6k3h|core|typo3/cms-core": {
-        "contentHash": "1ea405e2ea0af3c7808e288d97a02973501c0795ffba498884e05fa91a877d97",
+        "contentHash": "14034706a495f56447128628d5b235e32f96a0344837b1d88ac3d1533499a369",
         "promptVersion": 4,
         "langs": {
             "en": {
-                "plainImpact": "A check that should only let the backend and the Install Tool accept requests coming from themselves stopped working, so any page on the site's own domains is now trusted too. Someone who manages to run their own script on such a page can make the browser of a logged-in editor or administrator perform backend and Install Tool actions with that person's rights.",
-                "urgency": "Schedule this soon, since it turns any flaw that lets someone run code on a page of your site into control over the backend. The risk is highest if those domains host content or extensions where others could inject code."
+                "plainImpact": "A check meant to accept backend and Install Tool requests only from the backend itself no longer works, so any script running on the site's own domains, such as a frontend page, can send them. Someone who manages to run code on one of those pages can act in the backend or Install Tool with the rights of a logged-in user who visits it.",
+                "urgency": "Schedule this soon, since it removes a safeguard against attacks on backend users. It matters most if any page on the site's domains could let outsiders run their own code there."
             },
             "de": {
-                "plainImpact": "Eine alte Schutzprüfung greift nicht mehr: Das Backend und das Installationswerkzeug nehmen Anfragen von jeder Seite auf den eigenen Domains an, auch von normalen Webseiten. Wer dort eigenen Programmcode ausführen kann, kann damit im Namen eines angemeldeten Redakteurs oder Administrators Aktionen im Backend auslösen.",
-                "urgency": "Bald einplanen, vor allem wenn auf den eigenen Domains fremder Code laufen könnte, etwa durch eine andere Lücke oder eingebundene Skripte. Die Lücke wirkt nur zusammen mit einer solchen Möglichkeit und einem angemeldeten Benutzer."
+                "plainImpact": "Eine Schutzprüfung im Backend und im Installationswerkzeug greift nicht mehr, weil jede Seite der eigenen Domain als vertrauenswürdige Herkunft gilt. Wer eigenen Code auf einer Seite der Website ausführen kann, kann damit im Namen eines angemeldeten Redakteurs oder Administrators Aktionen im Backend und im Installationswerkzeug auslösen.",
+                "urgency": "Zeitnah einplanen, besonders wenn sich Redakteure oder Administratoren auf derselben Domain anmelden, über die auch die öffentlichen Seiten laufen. Ausnutzbar ist das nur, wenn ein Angreifer zusätzlich eigenen Code auf einer dieser Seiten zum Laufen bringen kann, etwa über eine weitere Lücke."
             }
         }
     },
