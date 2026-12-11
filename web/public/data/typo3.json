@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-10T15:22:10+00:00",
+    "generatedAt": "2026-12-11T21:20:41+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3864,6 +3864,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-hrz5-55gq-w5ft",
+            "cve": null,
+            "package": "guzzlehttp/psr7",
+            "optional": false,
+            "severity": "medium",
+            "title": "Host Confusion via Incomplete Bracketed Host Validation in guzzlehttp/psr7",
+            "affectedVersions": "<2.13.4",
+            "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.8",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.36",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-jj5t-2zs1-dcfm",
             "cve": "CVE-2026-48998",
             "package": "guzzlehttp/psr7",
@@ -4341,9 +4372,9 @@
             "package": "guzzlehttp/psr7",
             "optional": false,
             "severity": "medium",
-            "title": "guzzlehttp/psr7: Host Confusion via Weak URI Host Validation",
+            "title": "Host Confusion via Weak URI Host Validation in guzzlehttp/psr7",
             "affectedVersions": "<2.12.3",
-            "link": "https://github.com/advisories/GHSA-c2w2-prh8-qm98",
+            "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-c2w2-prh8-qm98",
             "affected": {
                 "14": {
                     "from": "14.0.0",
