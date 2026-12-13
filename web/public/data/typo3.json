@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-11T21:20:41+00:00",
+    "generatedAt": "2026-12-13T16:22:43+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3690,6 +3690,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-cnsr-z4mf-dxg5",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Quadratic parse-error bookkeeping, unescaped xmlns:* serialization, xmlns TypeError and invalid UTF-8 deletion in masterminds/html5",
+            "affectedVersions": "<=2.11.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-pj59-fvjc-74pp",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.11",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.39",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-cnw1-2ytm-cgr8",
             "cve": "CVE-2026-69245",
             "package": "guzzlehttp/guzzle",
@@ -3882,6 +3913,37 @@
                 "13": {
                     "from": "13.0.0",
                     "fixedIn": "13.4.36",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-hwqc-tm2g-7g35",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Parser converts safe attributes containing form feed characters into dangerous attributes",
+            "affectedVersions": "<=2.11.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-6c7p-58mg-f5jv",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.11",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.39",
                     "fixedInElts": false,
                     "enforcedIn": null
                 },
