@@ -55,6 +55,20 @@
             }
         }
     },
+    "PKSA-2h1r-5x3n-26n8|core|typo3/cms-extbase": {
+        "contentHash": "dcee1912b463d724a3ddbfffca3788fa8b81e8c6dc9b90ae6f07e80a1c45313b",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A backend editor who can edit a plugin content element can make any such plugin show page templates from a folder they control. They can also make it show records they are not allowed to see, and for the frontend login plugin change the password reset email and its sender.",
+                "urgency": "Schedule this soon if editors you do not fully trust can edit plugin content elements. It needs a valid backend account with access to those elements, so sites with only trusted editors are less exposed."
+            },
+            "de": {
+                "plainImpact": "Ein Redakteur mit Zugriff auf ein Plugin-Inhaltselement kann mit einer manipulierten Anfrage eigene Vorlagen aus einem Ordner unter seiner Kontrolle für die Seitenausgabe einsetzen und Datensätze aus Ordnern lesen, auf die er keinen Zugriff hat. Beim Anmelde-Plugin für Website-Besucher kann er zusätzlich Inhalt und Absender der Mail zum Zurücksetzen des Passworts ändern.",
+                "urgency": "Bald einplanen, wenn Redakteure Plugin-Inhaltselemente bearbeiten dürfen und nicht allen Backend-Benutzern voll vertraut wird. Ohne gültiges Backend-Konto mit Zugriff auf solche Inhaltselemente ist die Lücke nicht ausnutzbar."
+            }
+        }
+    },
     "PKSA-2ssc-6m7w-s9xh|core|typo3/cms-core": {
         "contentHash": "117dd35da149a949ba1a55cc41d9f385e8ecdee5d95361ac67b10531d00872fa",
         "promptVersion": 4,
@@ -167,6 +181,20 @@
             }
         }
     },
+    "PKSA-4ws2-4g59-2ghw|optional|typo3/cms-form": {
+        "contentHash": "f6ab7192fddb99178a034329cab3a5307be18c619771b6934d83c7588c64f4a1",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A logged-in backend user who can set up what happens after a form is sent can read server settings, including hidden environment values and the site configuration. On forms with a file upload field, that user can also delete whole folders of stored files, up to everything in the file storage, even without file permissions.",
+                "urgency": "Schedule this soon if editors you do not fully trust can edit forms or change form settings in the form content element. Without such backend accounts, the issue cannot be used."
+            },
+            "de": {
+                "plainImpact": "Ein angemeldeter Redakteur kann über die Einstellungen für die Schritte nach dem Absenden eines Formulars Servereinstellungen, geheime Umgebungswerte und die Seitenkonfiguration auslesen. Bei Formularen mit Datei-Hochladefeld kann er ganze Ordner im Dateispeicher bis hin zum Hauptordner löschen, auch ohne eigene Dateirechte.",
+                "urgency": "Bald einplanen, wenn Redakteure Zugriff auf den Formular-Editor oder das Formular-Inhaltselement haben. Ohne solche Redakteurskonten besteht kein Risiko."
+            }
+        }
+    },
     "PKSA-54yn-xn5g-k3j9|core|typo3/cms-backend": {
         "contentHash": "71de4b6ee5445b61cc0811e39558a9a2a59c2269bbba6ed08d01ae81fc416e6a",
         "promptVersion": 4,
@@ -192,6 +220,20 @@
             "de": {
                 "plainImpact": "Wer eine bestimmte Datei im öffentlichen Webordner oder im Projektordner ablegen kann, öffnet den Einrichtungsassistenten ohne Anmeldung erneut. Darüber lassen sich die Datenbankverbindung ändern und neue Administratorkonten anlegen, also die volle Kontrolle über den Server übernehmen.",
                 "urgency": "Sofort einplanen, besonders wenn Redakteure mit wenigen Rechten im Backend arbeiten, denn schon sie können so eine Datei anlegen. Auch übrig gebliebene oder aus einer Sicherung wiederhergestellte Markierungsdateien reichen dafür aus."
+            }
+        }
+    },
+    "PKSA-63yc-761t-dnng|core|typo3/cms-core": {
+        "contentHash": "9aa1aacb7aca29e2d5799994a3506f5d60d87ad36305fd0bb807121f27509367",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "Anyone sending a request can switch the site into its development mode by adding a special value to the request. A logged-in backend administrator can then act with full system maintainer rights, and the extra password check before sensitive backend actions is skipped.",
+                "urgency": "Schedule this soon, unless the server already sets the site's mode explicitly, because then a request cannot change it. Gaining the higher rights still requires an existing backend administrator account."
+            },
+            "de": {
+                "plainImpact": "Jeder Besucher kann durch eine Angabe in seiner Anfrage die Seite in den Entwicklungsmodus schalten. Ein angemeldeter Administrator erhält dadurch die höchsten Systemrechte, und die erneute Passwortabfrage vor heiklen Aktionen im Backend entfällt.",
+                "urgency": "Bald einplanen, denn ein Angreifer braucht dafür ein gültiges Administratorkonto. Nicht betroffen ist, wer den Anwendungsmodus auf dem Server fest eingestellt hat."
             }
         }
     },
@@ -234,6 +276,20 @@
             "de": {
                 "plainImpact": "Ein Angreifer kann die Übersichtsseite (Dashboard) eines Redakteurs im Verwaltungsbereich verändern, ohne dass dieser es merkt. Dafür muss der Redakteur angemeldet sein und auf einen präparierten Link klicken, etwa aus einer E-Mail.",
                 "urgency": "Mit normaler Priorität beim nächsten Wartungstermin einplanen, da nur die Dashboard-Einstellungen betroffen sind. Dringender wird es, wenn die Prüfung der Herkunft von Anfragen im Verwaltungsbereich abgeschaltet ist und die Cookie-Einstellung für den Verwaltungsbereich gelockert wurde, weil dann schon der Besuch einer manipulierten Webseite reicht."
+            }
+        }
+    },
+    "PKSA-71yx-t82k-jn72|optional|typo3/cms-indexed-search": {
+        "contentHash": "37e0ff482c16274507f8e2433d959f30423adf4e3698821e41c4c6c3da90d21a",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A logged-in editor who can use the site search admin area can delete the search data of any page, even pages they are not allowed to manage, and clear the stored copies of those pages. As a result, those pages can drop out of the site search until they are indexed again.",
+                "urgency": "This only matters if the site uses the built-in site search and editors who should not manage all pages have access to its admin area. Include it in your next regular update, or sooner if you do not fully trust those editors."
+            },
+            "de": {
+                "plainImpact": "Ein Backend-Benutzer mit Zugriff auf das Modul der Seitensuche kann die Suchdaten beliebiger Seiten löschen, auch von Seiten, für die er keine Rechte hat. Dabei kann er auch den Zwischenspeicher dieser Seiten leeren.",
+                "urgency": "Betrifft nur Seiten, die die eingebaute Seitensuche nutzen, und setzt ein Backend-Konto mit Zugriff auf deren Modul voraus. Mit der nächsten regulären Wartung einplanen, früher, wenn viele oder wenig vertrauenswürdige Redakteure dieses Modul nutzen dürfen."
             }
         }
     },
@@ -517,6 +573,20 @@
             }
         }
     },
+    "PKSA-dy5s-yjqz-5ynh|optional|typo3/cms-seo": {
+        "contentHash": "25ff1cf1ce5b13d1a1c72f81b9e5bd7e4938b4e9a575f27b3c508278d58f3b9e",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "Anyone, without logging in, can read the site's search-engine page list and see entries that should only be visible to certain logged-in website members. This reveals their web addresses, which often include the entry's title, and when they were last changed.",
+                "urgency": "Schedule this soon if the site builds its search-engine page list from records and some of those records are limited to member groups. Without such restricted records, nothing is exposed."
+            },
+            "de": {
+                "plainImpact": "Die automatisch erzeugte Seitenübersicht für Suchmaschinen listet auch Datensätze auf, die nur für bestimmte angemeldete Besuchergruppen gedacht sind. Jeder Besucher ohne Anmeldung sieht so deren Adressen, die oft den Titel enthalten, und das Datum der letzten Änderung.",
+                "urgency": "Bald einplanen, wenn die Seitenübersicht für Suchmaschinen Datensätze wie News enthält und einige davon nur für bestimmte Besuchergruppen freigegeben sind. Ohne solche geschützten Datensätze in der Übersicht ist die Seite nicht betroffen."
+            }
+        }
+    },
     "PKSA-fykt-pmbg-txnv|optional|typo3/cms-form": {
         "contentHash": "fd434e43ed215706d4ab79075fa642eb201e1d5b1fa8dc26b2fec0b7533fada9",
         "promptVersion": 4,
@@ -528,6 +598,20 @@
             "de": {
                 "plainImpact": "Dateien, die über ein Formular hochgeladen werden, landen im allgemeinen Standardordner statt im eingestellten geschützten Ordner. Dort kann sie jeder direkt abrufen, ohne dass geprüft wird, wer Zugriff haben darf.",
                 "urgency": "Bald einplanen, wenn Formulare mit Datei- oder Bild-Upload einen eigenen, nicht öffentlichen Zielordner nutzen, und bereits hochgeladene Dateien im Standardordner prüfen. Formulare mit dem voreingestellten Zielordner sind nicht betroffen."
+            }
+        }
+    },
+    "PKSA-g8x4-tdvw-jdbh|core|typo3/cms-core": {
+        "contentHash": "ec4cfcc382dc5cfc882989bf632a3a78b0316b948e91c77b78dbad29c3fa8585",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A backend administrator who is not a system maintainer can make the site settings editor show the values of any server environment variable, such as the database password. Saving the settings also writes these secret values into the settings file in plain text, replacing the references to them.",
+                "urgency": "Schedule this soon if you have administrator accounts without system maintainer rights or keep secrets in environment variables. Also check your site settings files for secret values that were already written in plain text."
+            },
+            "de": {
+                "plainImpact": "Ein Administrator ohne Systemverwalter-Rechte kann im Backend beliebige Werte aus der Serverumgebung auslesen, etwa das Datenbank-Passwort. Beim Speichern der Seiteneinstellungen landen diese Werte zudem offen lesbar in der Einstellungsdatei, und übernommene Einstellungen aus anderen Dateien werden fest hineingeschrieben.",
+                "urgency": "Zeitnah einplanen, wenn es Administratoren ohne Systemverwalter-Rechte gibt, denen nicht jedes Geheimnis auf dem Server anvertraut werden soll. Das gilt auch für Seiten, deren Einstellungen bisher keine solchen Verweise auf Serverwerte enthalten."
             }
         }
     },
@@ -629,6 +713,20 @@
             }
         }
     },
+    "PKSA-hkhk-rj9m-4pmh|optional|typo3/cms-redirects": {
+        "contentHash": "f1f9c15403e38c00eab7425dbee1771145f26c583a97f43ee7c0e862f2efc303",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A logged-in backend user who may edit redirects can delete, restore, copy or move redirects that belong to sites they are not allowed to manage. This can break or change where links on those other sites lead.",
+                "urgency": "Plan this for the next regular update if the installation has several sites and gives backend users permission to edit redirects for only some of them. Without such backend users the issue cannot be used."
+            },
+            "de": {
+                "plainImpact": "Ein Redakteur, der Weiterleitungen bearbeiten darf, kann Weiterleitungen von Websites löschen, wiederherstellen, kopieren oder verschieben, für die er eigentlich keine Rechte hat. Die Prüfung, welche Websites er verwalten darf, greift nur beim Anlegen und Ändern.",
+                "urgency": "Betrifft nur Installationen mit mehreren Websites, bei denen Backend-Benutzer Weiterleitungen bearbeiten dürfen, aber nicht alle Websites verwalten sollen. Dann im nächsten regulären Update einplanen, sonst ist die Dringlichkeit gering."
+            }
+        }
+    },
     "PKSA-hqhs-7j5f-td2d|core|typo3/cms-core": {
         "contentHash": "9313e06224d56e536f757a6f1ca4ce970cf5c2aac573759c22117a7d214d9621",
         "promptVersion": 4,
@@ -640,6 +738,20 @@
             "de": {
                 "plainImpact": "Backend-Benutzer mit Schreibrecht auf die Tabelle für Formulardefinitionen können Formulare direkt anlegen, ändern oder löschen und dabei die Prüfungen des Formular-Systems umgehen. So können sie beliebige Formular-Einstellungen einschleusen, damit eigene Befehle an die Datenbank schicken und sich mehr Rechte verschaffen, als ihnen zustehen.",
                 "urgency": "Bald einplanen, wenn Backend-Benutzer, die nicht volle Administratoren sind, Schreibrecht auf die Tabelle für Formulardefinitionen haben; ohne solche Benutzer ist das Risiko gering."
+            }
+        }
+    },
+    "PKSA-j2zm-yfwz-qc5m|optional|typo3/cms-impexp": {
+        "contentHash": "fa259f312dab9fd9a510cf2adeed0135e61d234e3bb54c7ab1d26b0615953d26",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A backend editor who is allowed to export can pull out complete records from tables they are not allowed to see, as long as those records sit on pages they can access. This includes website member accounts with their scrambled passwords.",
+                "urgency": "This only matters if non-admin backend users have been given permission to use the export. If that permission is switched on for anyone, schedule the update soon."
+            },
+            "de": {
+                "plainImpact": "Ein Redakteur ohne Adminrechte, der Daten exportieren darf, kann ganze Datensätze aus Tabellen herunterladen, auf die er eigentlich keinen Zugriff hat, solange sie auf Seiten in seinem freigegebenen Seitenbereich liegen. Dazu gehören zum Beispiel Website-Benutzer samt ihren verschlüsselt gespeicherten Passwörtern.",
+                "urgency": "Betrifft nur Seiten, auf denen Redakteure ohne Adminrechte die Exportfunktion ausdrücklich freigeschaltet bekommen haben; dann zeitnah einplanen. Ohne diese Freischaltung ist das Risiko gering."
             }
         }
     },
@@ -710,6 +822,20 @@
             "de": {
                 "plainImpact": "Ein Angreifer kann einen angemeldeten Redakteur dazu bringen, über einen präparierten Link ungewollt Einträge im Suchindex-Modul des Backends zu löschen. Der Redakteur merkt davon nichts, die Aktion läuft mit seinen Rechten.",
                 "urgency": "Mit dem nächsten regulären Update einplanen, wenn die Erweiterung für die interne Suche genutzt wird. Es braucht einen angemeldeten Backend-Nutzer, der einen fremden Link öffnet; über manipulierte Webseiten geht es nur, wenn die Herkunftsprüfung für Backend-Anfragen abgeschaltet und die Cookie-Einstellung des Backends gelockert ist."
+            }
+        }
+    },
+    "PKSA-nkb2-nxk8-gvx4|optional|typo3/cms-workspaces": {
+        "contentHash": "6b9f52dfbe758e03626617f955692eefa06c9abc0034520c73ee07caf575a3d6",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "A backend user who can edit records in a workspace can move them straight to \"ready to publish\" and skip the review steps meant to come first. Backend users working on the live site can also change the review step of records in workspaces they do not belong to.",
+                "urgency": "This only matters if you use workspaces with a review process and have backend users with edit rights there. Include it in your next regular update."
+            },
+            "de": {
+                "plainImpact": "Mitglieder eines Arbeitsbereichs können Inhalte direkt in eine spätere Freigabestufe schieben, etwa gleich auf „bereit zur Veröffentlichung“, und so die vorgesehene Prüfung überspringen. Backend-Nutzer im Live-Bereich können zudem die Stufe von Inhalten in fremden Arbeitsbereichen ändern.",
+                "urgency": "Betrifft nur Seiten, die Arbeitsbereiche mit Freigabestufen nutzen, und setzt ein Backend-Konto mit Bearbeitungsrechten voraus. Mit dem nächsten regulären Update einplanen, früher, wenn der Prüfablauf verbindlich eingehalten werden muss."
             }
         }
     },
@@ -1004,6 +1130,20 @@
             "de": {
                 "plainImpact": "Ein Angreifer kann einen angemeldeten Backend-Benutzer dazu bringen, unbemerkt Einträge im Protokoll-Modul zu löschen. Dafür reicht es, dass der Benutzer einen präparierten Link öffnet, etwa aus einer E-Mail.",
                 "urgency": "Mit dem nächsten regulären Update einplanen; ein Angriff setzt voraus, dass ein Redakteur im Backend angemeldet ist und auf einen solchen Link hereinfällt. Über manipulierte Webseiten klappt das nur, wenn die Herkunftsprüfung für Backend-Aufrufe abgeschaltet ist und die Cookie-Einstellung des Backends Aufrufe von fremden Seiten zulässt."
+            }
+        }
+    },
+    "PKSA-xdz1-sk3t-kx3f|optional|typo3/cms-form": {
+        "contentHash": "b5b3deaf788a253541aa78a490968c60c6366c767c5e2877b864cfd5095ef731",
+        "promptVersion": 4,
+        "langs": {
+            "en": {
+                "plainImpact": "Anyone, without logging in, can type a special text into a form field and get back the server's internal settings, including stored secrets and the site configuration, for example in the confirmation message or in an email sent to them. Combined with a second advisory fixed in the same update, they can also delete files and folders on the site.",
+                "urgency": "Update immediately if the site uses forms where an action after sending, such as the confirmation message or the subject of an email to the sender, repeats what the visitor typed. Sites without such forms are not exposed to this issue."
+            },
+            "de": {
+                "plainImpact": "Ohne Anmeldung kann jemand in ein Formularfeld einen Platzhalter eintragen, den das System danach noch einmal auflöst. So können interne Serverdaten, auch Umgebungsvariablen, und die Seitenkonfiguration etwa in der Bestätigungsnachricht oder einer E-Mail an den Absender sichtbar werden, und zusammen mit einer zweiten Lücke lassen sich sogar Dateien und Ordner löschen.",
+                "urgency": "Sofort aktualisieren, wenn die Seite Formulare nutzt, deren Bestätigungstext oder E-Mail-Angaben Werte aus Formularfeldern übernehmen. Ohne solche Formulare ist die Gefahr geringer, das Update sollte aber trotzdem zügig eingespielt werden."
             }
         }
     },

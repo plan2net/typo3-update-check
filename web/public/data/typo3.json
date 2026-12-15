@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-15T08:28:06+00:00",
+    "generatedAt": "2026-12-15T09:29:11+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -9,7 +9,7 @@
             "releases": [
                 {
                     "version": "12.4.53",
-                    "date": "2026-12-15T07:57:34+01:00",
+                    "date": "2026-12-15T07:57:00+01:00",
                     "type": "security",
                     "elts": true
                 },
@@ -686,9 +686,15 @@
         "14": {
             "maintainedUntil": "2029-06-30T00:00:00+02:00",
             "eltsUntil": "2032-06-30T00:00:00+02:00",
-            "latestFree": "14.3.13",
-            "latestElts": "14.3.13",
+            "latestFree": "14.3.14",
+            "latestElts": "14.3.14",
             "releases": [
+                {
+                    "version": "14.3.14",
+                    "date": "2026-12-15T08:26:27+01:00",
+                    "type": "security",
+                    "elts": false
+                },
                 {
                     "version": "14.3.13",
                     "date": "2026-12-08T11:48:09+01:00",
@@ -920,6 +926,43 @@
                 "de": {
                     "plainImpact": "Jemand kann über eine präparierte Adresse eigenen Code in eine Seite einschleusen, die noch nicht zwischengespeichert ist. Dieser Code wird dann mitgespeichert und läuft im Browser jedes weiteren Besuchers.",
                     "urgency": "Zeitnah einplanen, wenn die Website ihre Adressen automatisch mit dem passenden Pfad-Anfang versehen lässt oder eigener Code die Adresse der Website aus der Anfrage ermittelt. Betroffen sind vor allem Apache- und IIS-Server, auf denen PHP als eigener Prozess läuft, möglicherweise auch nginx."
+                }
+            }
+        },
+        {
+            "id": "PKSA-2h1r-5x3n-26n8",
+            "cve": "CVE-2026-149825",
+            "package": "typo3/cms-extbase",
+            "optional": false,
+            "severity": "high",
+            "title": "TYPO3-CORE-SA-2026-037: Broken Access Control in Extbase Plugin Configuration",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-037",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A backend editor who can edit a plugin content element can make any such plugin show page templates from a folder they control. They can also make it show records they are not allowed to see, and for the frontend login plugin change the password reset email and its sender.",
+                    "urgency": "Schedule this soon if editors you do not fully trust can edit plugin content elements. It needs a valid backend account with access to those elements, so sites with only trusted editors are less exposed."
+                },
+                "de": {
+                    "plainImpact": "Ein Redakteur mit Zugriff auf ein Plugin-Inhaltselement kann mit einer manipulierten Anfrage eigene Vorlagen aus einem Ordner unter seiner Kontrolle für die Seitenausgabe einsetzen und Datensätze aus Ordnern lesen, auf die er keinen Zugriff hat. Beim Anmelde-Plugin für Website-Besucher kann er zusätzlich Inhalt und Absender der Mail zum Zurücksetzen des Passworts ändern.",
+                    "urgency": "Bald einplanen, wenn Redakteure Plugin-Inhaltselemente bearbeiten dürfen und nicht allen Backend-Benutzern voll vertraut wird. Ohne gültiges Backend-Konto mit Zugriff auf solche Inhaltselemente ist die Lücke nicht ausnutzbar."
                 }
             }
         },
@@ -1163,6 +1206,43 @@
             }
         },
         {
+            "id": "PKSA-4ws2-4g59-2ghw",
+            "cve": "CVE-2026-149821",
+            "package": "typo3/cms-form",
+            "optional": true,
+            "severity": "high",
+            "title": "TYPO3-CORE-SA-2026-036: Arbitrary File Deletion in Form Framework",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-036",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A logged-in backend user who can set up what happens after a form is sent can read server settings, including hidden environment values and the site configuration. On forms with a file upload field, that user can also delete whole folders of stored files, up to everything in the file storage, even without file permissions.",
+                    "urgency": "Schedule this soon if editors you do not fully trust can edit forms or change form settings in the form content element. Without such backend accounts, the issue cannot be used."
+                },
+                "de": {
+                    "plainImpact": "Ein angemeldeter Redakteur kann über die Einstellungen für die Schritte nach dem Absenden eines Formulars Servereinstellungen, geheime Umgebungswerte und die Seitenkonfiguration auslesen. Bei Formularen mit Datei-Hochladefeld kann er ganze Ordner im Dateispeicher bis hin zum Hauptordner löschen, auch ohne eigene Dateirechte.",
+                    "urgency": "Bald einplanen, wenn Redakteure Zugriff auf den Formular-Editor oder das Formular-Inhaltselement haben. Ohne solche Redakteurskonten besteht kein Risiko."
+                }
+            }
+        },
+        {
             "id": "PKSA-54yn-xn5g-k3j9",
             "cve": "CVE-2025-59020",
             "package": "typo3/cms-backend",
@@ -1224,6 +1304,43 @@
                 "de": {
                     "plainImpact": "Wer eine bestimmte Datei im öffentlichen Webordner oder im Projektordner ablegen kann, öffnet den Einrichtungsassistenten ohne Anmeldung erneut. Darüber lassen sich die Datenbankverbindung ändern und neue Administratorkonten anlegen, also die volle Kontrolle über den Server übernehmen.",
                     "urgency": "Sofort einplanen, besonders wenn Redakteure mit wenigen Rechten im Backend arbeiten, denn schon sie können so eine Datei anlegen. Auch übrig gebliebene oder aus einer Sicherung wiederhergestellte Markierungsdateien reichen dafür aus."
+                }
+            }
+        },
+        {
+            "id": "PKSA-63yc-761t-dnng",
+            "cve": "CVE-2026-149849",
+            "package": "typo3/cms-core",
+            "optional": false,
+            "severity": "high",
+            "title": "TYPO3-CORE-SA-2026-040: Privilege Escalation in Application Context Handling",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-040",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "Anyone sending a request can switch the site into its development mode by adding a special value to the request. A logged-in backend administrator can then act with full system maintainer rights, and the extra password check before sensitive backend actions is skipped.",
+                    "urgency": "Schedule this soon, unless the server already sets the site's mode explicitly, because then a request cannot change it. Gaining the higher rights still requires an existing backend administrator account."
+                },
+                "de": {
+                    "plainImpact": "Jeder Besucher kann durch eine Angabe in seiner Anfrage die Seite in den Entwicklungsmodus schalten. Ein angemeldeter Administrator erhält dadurch die höchsten Systemrechte, und die erneute Passwortabfrage vor heiklen Aktionen im Backend entfällt.",
+                    "urgency": "Bald einplanen, denn ein Angreifer braucht dafür ein gültiges Administratorkonto. Nicht betroffen ist, wer den Anwendungsmodus auf dem Server fest eingestellt hat."
                 }
             }
         },
@@ -1309,6 +1426,43 @@
                 }
             },
             "explanation": null
+        },
+        {
+            "id": "PKSA-71yx-t82k-jn72",
+            "cve": "CVE-2026-149882",
+            "package": "typo3/cms-indexed-search",
+            "optional": true,
+            "severity": "medium",
+            "title": "TYPO3-CORE-SA-2026-043: Broken Access Control in Indexed Search Module",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-043",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A logged-in editor who can use the site search admin area can delete the search data of any page, even pages they are not allowed to manage, and clear the stored copies of those pages. As a result, those pages can drop out of the site search until they are indexed again.",
+                    "urgency": "This only matters if the site uses the built-in site search and editors who should not manage all pages have access to its admin area. Include it in your next regular update, or sooner if you do not fully trust those editors."
+                },
+                "de": {
+                    "plainImpact": "Ein Backend-Benutzer mit Zugriff auf das Modul der Seitensuche kann die Suchdaten beliebiger Seiten löschen, auch von Seiten, für die er keine Rechte hat. Dabei kann er auch den Zwischenspeicher dieser Seiten leeren.",
+                    "urgency": "Betrifft nur Seiten, die die eingebaute Seitensuche nutzen, und setzt ein Backend-Konto mit Zugriff auf deren Modul voraus. Mit der nächsten regulären Wartung einplanen, früher, wenn viele oder wenig vertrauenswürdige Redakteure dieses Modul nutzen dürfen."
+                }
+            }
         },
         {
             "id": "PKSA-72zd-w89p-dd55",
@@ -1893,6 +2047,43 @@
             }
         },
         {
+            "id": "PKSA-dy5s-yjqz-5ynh",
+            "cve": "CVE-2026-149850",
+            "package": "typo3/cms-seo",
+            "optional": true,
+            "severity": "medium",
+            "title": "TYPO3-CORE-SA-2026-041: Information Disclosure in XML Sitemap",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-041",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "Anyone, without logging in, can read the site's search-engine page list and see entries that should only be visible to certain logged-in website members. This reveals their web addresses, which often include the entry's title, and when they were last changed.",
+                    "urgency": "Schedule this soon if the site builds its search-engine page list from records and some of those records are limited to member groups. Without such restricted records, nothing is exposed."
+                },
+                "de": {
+                    "plainImpact": "Die automatisch erzeugte Seitenübersicht für Suchmaschinen listet auch Datensätze auf, die nur für bestimmte angemeldete Besuchergruppen gedacht sind. Jeder Besucher ohne Anmeldung sieht so deren Adressen, die oft den Titel enthalten, und das Datum der letzten Änderung.",
+                    "urgency": "Bald einplanen, wenn die Seitenübersicht für Suchmaschinen Datensätze wie News enthält und einige davon nur für bestimmte Besuchergruppen freigegeben sind. Ohne solche geschützten Datensätze in der Übersicht ist die Seite nicht betroffen."
+                }
+            }
+        },
+        {
             "id": "PKSA-fykt-pmbg-txnv",
             "cve": "CVE-2026-109162",
             "package": "typo3/cms-form",
@@ -1916,6 +2107,38 @@
                 "de": {
                     "plainImpact": "Dateien, die über ein Formular hochgeladen werden, landen im allgemeinen Standardordner statt im eingestellten geschützten Ordner. Dort kann sie jeder direkt abrufen, ohne dass geprüft wird, wer Zugriff haben darf.",
                     "urgency": "Bald einplanen, wenn Formulare mit Datei- oder Bild-Upload einen eigenen, nicht öffentlichen Zielordner nutzen, und bereits hochgeladene Dateien im Standardordner prüfen. Formulare mit dem voreingestellten Zielordner sind nicht betroffen."
+                }
+            }
+        },
+        {
+            "id": "PKSA-g8x4-tdvw-jdbh",
+            "cve": "CVE-2026-149879",
+            "package": "typo3/cms-core",
+            "optional": false,
+            "severity": "medium",
+            "title": "TYPO3-CORE-SA-2026-042: Information Disclosure in Site Management",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-042",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A backend administrator who is not a system maintainer can make the site settings editor show the values of any server environment variable, such as the database password. Saving the settings also writes these secret values into the settings file in plain text, replacing the references to them.",
+                    "urgency": "Schedule this soon if you have administrator accounts without system maintainer rights or keep secrets in environment variables. Also check your site settings files for secret values that were already written in plain text."
+                },
+                "de": {
+                    "plainImpact": "Ein Administrator ohne Systemverwalter-Rechte kann im Backend beliebige Werte aus der Serverumgebung auslesen, etwa das Datenbank-Passwort. Beim Speichern der Seiteneinstellungen landen diese Werte zudem offen lesbar in der Einstellungsdatei, und übernommene Einstellungen aus anderen Dateien werden fest hineingeschrieben.",
+                    "urgency": "Zeitnah einplanen, wenn es Administratoren ohne Systemverwalter-Rechte gibt, denen nicht jedes Geheimnis auf dem Server anvertraut werden soll. Das gilt auch für Seiten, deren Einstellungen bisher keine solchen Verweise auf Serverwerte enthalten."
                 }
             }
         },
@@ -2136,6 +2359,43 @@
             }
         },
         {
+            "id": "PKSA-hkhk-rj9m-4pmh",
+            "cve": "CVE-2026-149847",
+            "package": "typo3/cms-redirects",
+            "optional": true,
+            "severity": "medium",
+            "title": "TYPO3-CORE-SA-2026-039: Broken Access Control in Redirects",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-039",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A logged-in backend user who may edit redirects can delete, restore, copy or move redirects that belong to sites they are not allowed to manage. This can break or change where links on those other sites lead.",
+                    "urgency": "Plan this for the next regular update if the installation has several sites and gives backend users permission to edit redirects for only some of them. Without such backend users the issue cannot be used."
+                },
+                "de": {
+                    "plainImpact": "Ein Redakteur, der Weiterleitungen bearbeiten darf, kann Weiterleitungen von Websites löschen, wiederherstellen, kopieren oder verschieben, für die er eigentlich keine Rechte hat. Die Prüfung, welche Websites er verwalten darf, greift nur beim Anlegen und Ändern.",
+                    "urgency": "Betrifft nur Installationen mit mehreren Websites, bei denen Backend-Benutzer Weiterleitungen bearbeiten dürfen, aber nicht alle Websites verwalten sollen. Dann im nächsten regulären Update einplanen, sonst ist die Dringlichkeit gering."
+                }
+            }
+        },
+        {
             "id": "PKSA-hqhs-7j5f-td2d",
             "cve": "CVE-2026-49741",
             "package": "typo3/cms-core",
@@ -2159,6 +2419,43 @@
                 "de": {
                     "plainImpact": "Backend-Benutzer mit Schreibrecht auf die Tabelle für Formulardefinitionen können Formulare direkt anlegen, ändern oder löschen und dabei die Prüfungen des Formular-Systems umgehen. So können sie beliebige Formular-Einstellungen einschleusen, damit eigene Befehle an die Datenbank schicken und sich mehr Rechte verschaffen, als ihnen zustehen.",
                     "urgency": "Bald einplanen, wenn Backend-Benutzer, die nicht volle Administratoren sind, Schreibrecht auf die Tabelle für Formulardefinitionen haben; ohne solche Benutzer ist das Risiko gering."
+                }
+            }
+        },
+        {
+            "id": "PKSA-j2zm-yfwz-qc5m",
+            "cve": "CVE-2026-149883",
+            "package": "typo3/cms-impexp",
+            "optional": true,
+            "severity": "medium",
+            "title": "TYPO3-CORE-SA-2026-044: Broken Access Control in Import/Export Module",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-044",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A backend editor who is allowed to export can pull out complete records from tables they are not allowed to see, as long as those records sit on pages they can access. This includes website member accounts with their scrambled passwords.",
+                    "urgency": "This only matters if non-admin backend users have been given permission to use the export. If that permission is switched on for anyone, schedule the update soon."
+                },
+                "de": {
+                    "plainImpact": "Ein Redakteur ohne Adminrechte, der Daten exportieren darf, kann ganze Datensätze aus Tabellen herunterladen, auf die er eigentlich keinen Zugriff hat, solange sie auf Seiten in seinem freigegebenen Seitenbereich liegen. Dazu gehören zum Beispiel Website-Benutzer samt ihren verschlüsselt gespeicherten Passwörtern.",
+                    "urgency": "Betrifft nur Seiten, auf denen Redakteure ohne Adminrechte die Exportfunktion ausdrücklich freigeschaltet bekommen haben; dann zeitnah einplanen. Ohne diese Freischaltung ist das Risiko gering."
                 }
             }
         },
@@ -2280,6 +2577,43 @@
                 }
             },
             "explanation": null
+        },
+        {
+            "id": "PKSA-nkb2-nxk8-gvx4",
+            "cve": "CVE-2026-149845",
+            "package": "typo3/cms-workspaces",
+            "optional": true,
+            "severity": "low",
+            "title": "TYPO3-CORE-SA-2026-038: Broken Access Control in Workspaces",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-038",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "A backend user who can edit records in a workspace can move them straight to \"ready to publish\" and skip the review steps meant to come first. Backend users working on the live site can also change the review step of records in workspaces they do not belong to.",
+                    "urgency": "This only matters if you use workspaces with a review process and have backend users with edit rights there. Include it in your next regular update."
+                },
+                "de": {
+                    "plainImpact": "Mitglieder eines Arbeitsbereichs können Inhalte direkt in eine spätere Freigabestufe schieben, etwa gleich auf „bereit zur Veröffentlichung“, und so die vorgesehene Prüfung überspringen. Backend-Nutzer im Live-Bereich können zudem die Stufe von Inhalten in fremden Arbeitsbereichen ändern.",
+                    "urgency": "Betrifft nur Seiten, die Arbeitsbereiche mit Freigabestufen nutzen, und setzt ein Backend-Konto mit Bearbeitungsrechten voraus. Mit dem nächsten regulären Update einplanen, früher, wenn der Prüfablauf verbindlich eingehalten werden muss."
+                }
+            }
         },
         {
             "id": "PKSA-npmp-rd1w-2fyt",
@@ -2881,6 +3215,43 @@
                 }
             },
             "explanation": null
+        },
+        {
+            "id": "PKSA-xdz1-sk3t-kx3f",
+            "cve": "CVE-2026-138254",
+            "package": "typo3/cms-form",
+            "optional": true,
+            "severity": "critical",
+            "title": "TYPO3-CORE-SA-2026-035: Information Disclosure in Form Framework",
+            "affectedVersions": ">=14.0.0,<14.3.14|>=13.0.0,<13.4.42|>=12.0.0,<12.4.53|>=11.0.0,<11.5.58|>=10.0.0,<10.4.64",
+            "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-035",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.53",
+                    "fixedInElts": true
+                }
+            },
+            "explanation": {
+                "en": {
+                    "plainImpact": "Anyone, without logging in, can type a special text into a form field and get back the server's internal settings, including stored secrets and the site configuration, for example in the confirmation message or in an email sent to them. Combined with a second advisory fixed in the same update, they can also delete files and folders on the site.",
+                    "urgency": "Update immediately if the site uses forms where an action after sending, such as the confirmation message or the subject of an email to the sender, repeats what the visitor typed. Sites without such forms are not exposed to this issue."
+                },
+                "de": {
+                    "plainImpact": "Ohne Anmeldung kann jemand in ein Formularfeld einen Platzhalter eintragen, den das System danach noch einmal auflöst. So können interne Serverdaten, auch Umgebungsvariablen, und die Seitenkonfiguration etwa in der Bestätigungsnachricht oder einer E-Mail an den Absender sichtbar werden, und zusammen mit einer zweiten Lücke lassen sich sogar Dateien und Ordner löschen.",
+                    "urgency": "Sofort aktualisieren, wenn die Seite Formulare nutzt, deren Bestätigungstext oder E-Mail-Angaben Werte aus Formularfeldern übernehmen. Ohne solche Formulare ist die Gefahr geringer, das Update sollte aber trotzdem zügig eingespielt werden."
+                }
+            }
         },
         {
             "id": "PKSA-xxfm-2xcw-zytr",
@@ -3715,7 +4086,7 @@
                     "from": "14.0.0",
                     "fixedIn": "14.3.11",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.14"
                 },
                 "13": {
                     "from": "13.0.0",
@@ -3951,7 +4322,7 @@
                     "from": "14.0.0",
                     "fixedIn": "14.3.11",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "14.3.14"
                 },
                 "13": {
                     "from": "13.0.0",
