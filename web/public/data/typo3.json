@@ -1,12 +1,18 @@
 {
-    "generatedAt": "2026-12-13T16:22:43+00:00",
+    "generatedAt": "2026-12-15T08:28:06+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
             "eltsUntil": "2030-04-30T00:00:00+02:00",
             "latestFree": "12.4.45",
-            "latestElts": "12.4.52",
+            "latestElts": "12.4.53",
             "releases": [
+                {
+                    "version": "12.4.53",
+                    "date": "2026-12-15T07:57:34+01:00",
+                    "type": "security",
+                    "elts": true
+                },
                 {
                     "version": "12.4.52",
                     "date": "2026-11-17T11:01:25+01:00",
@@ -372,9 +378,15 @@
         "13": {
             "maintainedUntil": "2027-12-31T00:00:00+01:00",
             "eltsUntil": "2030-12-31T00:00:00+01:00",
-            "latestFree": "13.4.41",
-            "latestElts": "13.4.41",
+            "latestFree": "13.4.42",
+            "latestElts": "13.4.42",
             "releases": [
+                {
+                    "version": "13.4.42",
+                    "date": "2026-12-15T08:15:40+01:00",
+                    "type": "security",
+                    "elts": false
+                },
                 {
                     "version": "13.4.41",
                     "date": "2026-12-08T11:37:07+01:00",
@@ -3709,7 +3721,7 @@
                     "from": "13.0.0",
                     "fixedIn": "13.4.39",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.42"
                 },
                 "12": {
                     "from": "12.0.0",
@@ -3945,7 +3957,7 @@
                     "from": "13.0.0",
                     "fixedIn": "13.4.39",
                     "fixedInElts": false,
-                    "enforcedIn": null
+                    "enforcedIn": "13.4.42"
                 },
                 "12": {
                     "from": "12.0.0",
