@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-16T10:19:35+00:00",
+    "generatedAt": "2026-12-17T01:19:03+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4838,6 +4838,37 @@
                     "fixedIn": "13.4.41",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.41"
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-m2sm-vwsc-j9wy",
+            "cve": null,
+            "package": "guzzlehttp/guzzle",
+            "optional": false,
+            "severity": "high",
+            "title": "Proxy request header used as the HTTP proxy on CLI application servers in guzzlehttp/guzzle",
+            "affectedVersions": ">=7.0.0,<7.19.1|>=8.0.0,<8.8.1",
+            "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 }
             },
             "explanation": null
