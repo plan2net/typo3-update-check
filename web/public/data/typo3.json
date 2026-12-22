@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-17T01:19:03+00:00",
+    "generatedAt": "2026-12-22T19:19:09+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4819,7 +4819,7 @@
         },
         {
             "id": "PKSA-kv5x-nfzp-zykx",
-            "cve": null,
+            "cve": "CVE-2026-147643",
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
