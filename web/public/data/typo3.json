@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-22T19:19:09+00:00",
+    "generatedAt": "2026-12-23T16:21:03+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3614,12 +3614,12 @@
         },
         {
             "id": "PKSA-3rbx-zm6m-g9fw",
-            "cve": null,
+            "cve": "CVE-2026-145603",
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Malformed proxy URL can silently bypass the configured proxy in guzzlehttp/guzzle",
-            "affectedVersions": "<7.16.5|>=8.0.0,<8.5.4",
+            "title": "Malformed proxy URL can silently bypass the configured proxy",
+            "affectedVersions": ">=8.0.0,<8.5.4|<7.16.5",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h",
             "affected": {
                 "14": {
@@ -3649,8 +3649,8 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "low",
-            "title": "Response header lines misread as separate headers in guzzlehttp/guzzle",
-            "affectedVersions": "<7.17.4|>=8.0.0,<8.6.4",
+            "title": "Response header lines misread as separate headers",
+            "affectedVersions": ">=8.0.0,<8.6.4|<7.17.4",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq",
             "affected": {
                 "14": {
@@ -4314,7 +4314,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Unbounded response cookies risk denial of service in guzzlehttp/guzzle",
+            "title": "Unbounded response cookies risk denial of service",
             "affectedVersions": "<7.15.1",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f283-ghqc-fg79",
             "affected": {
@@ -4345,7 +4345,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Cookie Disclosure and Injection via IP-Address Domains in guzzlehttp/guzzle",
+            "title": "Cookie disclosure and injection via IP-address domains",
             "affectedVersions": "<7.12.3",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-g446-98w2-8p5w",
             "affected": {
@@ -4469,8 +4469,8 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Noncanonical cookie domain keeps subdomain scope in guzzlehttp/guzzle",
-            "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+            "title": "Noncanonical cookie domain keeps subdomain scope",
+            "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f7vp-7xgx-4w4r",
             "affected": {
                 "14": {
@@ -4531,7 +4531,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "URI fragments disclosed in redirect Referer headers in guzzlehttp/guzzle",
+            "title": "URI fragments disclosed in redirect Referer headers",
             "affectedVersions": "<7.15.1",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-h95v-h523-3mw8",
             "affected": {
@@ -4562,8 +4562,8 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "high",
-            "title": "Noncanonical host can bypass host-based checks in guzzlehttp/guzzle",
-            "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+            "title": "Noncanonical host can bypass host-based checks",
+            "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-v5mv-p594-2x33",
             "affected": {
                 "14": {
@@ -4643,7 +4643,7 @@
             "package": "guzzlehttp/psr7",
             "optional": false,
             "severity": "medium",
-            "title": "Host Confusion via Incomplete Bracketed Host Validation in guzzlehttp/psr7",
+            "title": "Host confusion via incomplete bracketed host validation",
             "affectedVersions": "<2.13.4",
             "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-jwvc-hj95-82hh",
             "affected": {
@@ -4823,7 +4823,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Reparsed URI string can bypass host-based checks in guzzlehttp/guzzle",
+            "title": "Reparsed URI string can bypass host-based checks",
             "affectedVersions": ">=8.0.0,<8.5.5",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-2g6w-c7gx-fxj8",
             "affected": {
@@ -4848,8 +4848,8 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "high",
-            "title": "Proxy request header used as the HTTP proxy on CLI application servers in guzzlehttp/guzzle",
-            "affectedVersions": ">=7.0.0,<7.19.1|>=8.0.0,<8.8.1",
+            "title": "Proxy request header used as the HTTP proxy on CLI application servers",
+            "affectedVersions": ">=8.0.0,<8.8.1|>=7.0.0,<7.19.1",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw",
             "affected": {
                 "14": {
@@ -5115,7 +5115,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Proxy-Authorization headers can be sent to origin servers in guzzlehttp/guzzle",
+            "title": "Proxy-Authorization headers can be sent to origin servers",
             "affectedVersions": "<7.14.2",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-94pj-82f3-465w",
             "affected": {
@@ -5142,12 +5142,12 @@
         },
         {
             "id": "PKSA-qbjw-g7cw-56zd",
-            "cve": null,
+            "cve": "CVE-2026-156108",
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "low",
-            "title": "Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle",
-            "affectedVersions": ">=7.3.0,<7.17.1|>=8.0.0,<8.6.1",
+            "title": "Proxy credentials disclosed to tunneled origins by the stream handler",
+            "affectedVersions": ">=8.0.0,<8.6.1|>=7.3.0,<7.17.1",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85",
             "affected": {
                 "14": {
@@ -5208,7 +5208,7 @@
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Host-only cookie scope is not preserved in guzzlehttp/guzzle",
+            "title": "Host-only cookie scope is not preserved",
             "affectedVersions": "<7.15.1",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-wm3w-8rrp-j577",
             "affected": {
@@ -5291,11 +5291,11 @@
         },
         {
             "id": "PKSA-ts7w-qjfc-3p2g",
-            "cve": null,
+            "cve": "CVE-2026-145047",
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "medium",
-            "title": "Malformed bracketed host can bypass host-based checks in guzzlehttp/guzzle",
+            "title": "Malformed bracketed host can bypass host-based checks",
             "affectedVersions": "<7.16.3",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47",
             "affected": {
@@ -5413,7 +5413,7 @@
             "package": "guzzlehttp/psr7",
             "optional": false,
             "severity": "medium",
-            "title": "Host Confusion via Weak URI Host Validation in guzzlehttp/psr7",
+            "title": "Host confusion via weak URI host validation",
             "affectedVersions": "<2.12.3",
             "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-c2w2-prh8-qm98",
             "affected": {
@@ -5440,12 +5440,12 @@
         },
         {
             "id": "PKSA-w3q2-571g-f8mk",
-            "cve": null,
+            "cve": "CVE-2026-145096",
             "package": "guzzlehttp/guzzle",
             "optional": false,
             "severity": "low",
-            "title": "URI fragments disclosed in stream handler request targets in guzzlehttp/guzzle",
-            "affectedVersions": "<7.16.3|>=8.0.0,<8.5.2",
+            "title": "URI fragments disclosed in stream handler request targets",
+            "affectedVersions": ">=8.0.0,<8.5.2|<7.16.3",
             "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35",
             "affected": {
                 "14": {
