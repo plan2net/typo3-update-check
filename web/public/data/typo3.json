@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-23T16:21:03+00:00",
+    "generatedAt": "2026-12-26T16:19:12+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3526,6 +3526,31 @@
             "explanation": null
         },
         {
+            "id": "PKSA-2hb8-d68y-mmrx",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "CPU DoS in remote-reference CSS stripping (image-set regex); sanitize() throws a TypeError instead of failing closed when the regex fails",
+            "affectedVersions": "=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-94x8-pw3c-6qcq",
+            "affected": {
+                "14": {
+                    "from": "14.3.8",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.4.36",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-2n2k-66v2-bwg3",
             "cve": "CVE-2026-45067",
             "package": "symfony/mime",
@@ -3730,9 +3755,9 @@
             "package": "enshrined/svg-sanitize",
             "optional": false,
             "severity": "medium",
-            "title": "svg-sanitizer Bypasses Attribute Sanitization",
+            "title": "By-Passing Attribute Sanitization",
             "affectedVersions": "<0.22.0",
-            "link": "https://github.com/advisories/GHSA-22wq-q86m-83fh",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-22wq-q86m-83fh",
             "affected": {
                 "13": {
                     "from": "13.0.0",
@@ -3805,9 +3830,9 @@
             "package": "enshrined/svg-sanitize",
             "optional": false,
             "severity": "medium",
-            "title": "svg-sanitizer: Mixed-case xlink:HrEf skips the `<use>` nesting-DoS check in Resolver::processReferences",
+            "title": "Mixed-case xlink:HrEf skips the `<use>` nesting-DoS check in Resolver::processReferences",
             "affectedVersions": "<=0.22.0",
-            "link": "https://github.com/advisories/GHSA-m9xh-6747-9r6f",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-m9xh-6747-9r6f",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -3993,7 +4018,7 @@
             "severity": "medium",
             "title": "enshrined/svg-sanitize: Stored XSS via DTD Entity / HTML5 Named Character Reference Collision",
             "affectedVersions": "<=0.22.0",
-            "link": "https://github.com/advisories/GHSA-9rjx-3jch-6vjf",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-9rjx-3jch-6vjf",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4068,6 +4093,37 @@
                     "fixedIn": null,
                     "fixedInElts": false,
                     "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-8yht-jcj3-d46m",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "high",
+            "title": "Quadratic CPU-exhaustion DoS in the pre-parse PHP-tag stripping loop (default config)",
+            "affectedVersions": ">=0.5.3,<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-2v7c-jx29-jprp",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
                 },
                 "12": {
                     "from": "12.0.0",
@@ -4402,6 +4458,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-bwmt-1dbz-ftrw",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "low",
+            "title": "enshrined/svg-sanitize: CSS Injection and Remote Reference Bypass (Multiple Vectors)",
+            "affectedVersions": "<=0.22.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-qhmf-972w-m957",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.8",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.8"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.36",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.36"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-cbx2-m9db-bmzd",
             "cve": "CVE-2026-107379",
             "package": "enshrined/svg-sanitize",
@@ -4409,7 +4496,7 @@
             "severity": "medium",
             "title": "enshrined/svg-sanitize: Denial of Service via DTD Attribute Declaration Crash",
             "affectedVersions": "<=0.22.0",
-            "link": "https://github.com/advisories/GHSA-v383-3rw5-q8rf",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-v383-3rw5-q8rf",
             "affected": {
                 "14": {
                     "from": "14.0.0",
@@ -4484,6 +4571,37 @@
                     "fixedIn": "13.4.34",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.39"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-dtzz-g62d-b9rt",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "UTF-16 encoded input bypasses DOCTYPE stripping (incomplete fix of GHSA-9rjx-3jch-6vjf)",
+            "affectedVersions": "<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-vjg7-f2wj-gqqh",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
                 },
                 "12": {
                     "from": "12.0.0",
@@ -4633,6 +4751,37 @@
                     "fixedIn": "12.4.0",
                     "fixedInElts": false,
                     "enforcedIn": "12.4.0"
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-hqqx-24kb-14px",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "Incomplete filtering of url() in SVG presentation attributes",
+            "affectedVersions": ">=0.5.0,<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-3vh3-jf65-656w",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 }
             },
             "explanation": null
@@ -4793,6 +4942,68 @@
             "explanation": null
         },
         {
+            "id": "PKSA-k31q-q65c-5hgc",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "high",
+            "title": "Exponential CPU blow-up (algorithmic-complexity DoS) in <use> reference-graph analysis",
+            "affectedVersions": ">=0.11.0,<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-hrwm-vcc9-hcm4",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-k85w-jqws-nnbd",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "Uncaught LogicException in sanitize() on well-formed non-SVG-rooted XML (crash / DoS)",
+            "affectedVersions": ">=0.11.0,<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-cgcm-4g72-hfgw",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-kb9m-81yw-f8dm",
             "cve": "CVE-2026-149633",
             "package": "symfony/expression-language",
@@ -4838,6 +5049,37 @@
                     "fixedIn": "13.4.41",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.41"
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-m2m8-472x-s3m6",
+            "cve": null,
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "XSS with animateTransform on Safari",
+            "affectedVersions": "<=1.0.0",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-q546-85r6-f39q",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.10",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.10"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.37",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.37"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 }
             },
             "explanation": null
@@ -5465,6 +5707,31 @@
                     "fixedIn": null,
                     "fixedInElts": false,
                     "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-w5xx-fpj1-9k28",
+            "cve": "CVE-2023-28426",
+            "package": "enshrined/svg-sanitize",
+            "optional": false,
+            "severity": "medium",
+            "title": "XSS Bypass",
+            "affectedVersions": "<=0.15.4",
+            "link": "https://github.com/darylldoyle/svg-sanitizer/security/advisories/GHSA-xrqq-wqh4-5hg2",
+            "affected": {
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.2.0",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.2.0"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": "12.4.15",
+                    "fixedInElts": false,
+                    "enforcedIn": "12.4.15"
                 }
             },
             "explanation": null
