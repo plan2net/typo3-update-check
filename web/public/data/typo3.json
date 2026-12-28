@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-28T16:20:35+00:00",
+    "generatedAt": "2026-12-28T18:21:47+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4520,6 +4520,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-bhsb-cczp-5nys",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Superquadratic serialization time in saveHTML on deeply nested input (namespace XPath query per element)",
+            "affectedVersions": "<=2.13.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-87m3-7x6p-7883",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-bwmt-1dbz-ftrw",
             "cve": null,
             "package": "enshrined/svg-sanitize",
@@ -5420,6 +5451,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-nxgs-rkrn-22zr",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Parser can convert inert script tags into active scripts",
+            "affectedVersions": "<=2.12.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-xpj3-pmgf-v94r",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.14"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.42"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-nxjs-s6hn-vb6m",
             "cve": "CVE-2026-121619",
             "package": "symfony/http-foundation",
@@ -5999,6 +6061,37 @@
                     "fixedIn": "13.4.1",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.10"
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-xf6q-n387-v9qt",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "low",
+            "title": "OutputRules::comment() writes comment data unescaped, allowing '-->' to break out of comments",
+            "affectedVersions": "<=2.12.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-fr95-3w5m-964m",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.14"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.42"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 }
             },
             "explanation": null
