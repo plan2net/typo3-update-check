@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-28T08:24:52+00:00",
+    "generatedAt": "2026-12-28T15:19:12+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4571,6 +4571,37 @@
                     "fixedIn": "13.4.34",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.39"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-drj8-zmg7-q2hs",
+            "cve": null,
+            "package": "egulias/email-validator",
+            "optional": false,
+            "severity": "high",
+            "title": "RFCValidation accepts any bytes after a domain-literal, including CRLF that reaches SMTP commands",
+            "affectedVersions": ">=1.0.0,<=4.0.4",
+            "link": "https://github.com/egulias/EmailValidator/security/advisories/GHSA-9h5m-6mj8-8r36",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.13",
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.41",
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 },
                 "12": {
                     "from": "12.0.0",
