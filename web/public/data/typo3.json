@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-28T18:21:47+00:00",
+    "generatedAt": "2026-12-28T20:19:08+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4000,6 +4000,37 @@
                     "fixedIn": "13.4.39",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.39"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-7dv8-vm1j-5q8t",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "high",
+            "title": "masterminds/html5 quadratic CPU on deeply nested elements (no depth limit): 320KB nested <div> takes ~11-14s",
+            "affectedVersions": "<=2.13.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-c8mh-53w2-xfxq",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 },
                 "12": {
                     "from": "12.0.0",
