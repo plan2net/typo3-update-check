@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-26T16:19:12+00:00",
+    "generatedAt": "2026-12-28T08:24:52+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -4521,7 +4521,7 @@
         },
         {
             "id": "PKSA-cnsr-z4mf-dxg5",
-            "cve": null,
+            "cve": "CVE-2026-144958",
             "package": "masterminds/html5",
             "optional": false,
             "severity": "medium",
