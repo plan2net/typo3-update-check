@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-28T15:19:12+00:00",
+    "generatedAt": "2026-12-28T16:20:35+00:00",
     "majors": {
         "12": {
             "maintainedUntil": "2026-04-30T00:00:00+02:00",
@@ -3806,6 +3806,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-544v-v37x-16cr",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Foreign content (SVG/MathML) parsed with HTML rules: raw-text by element name, no annotation-xml integration point",
+            "affectedVersions": "<=2.12.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-5pf2-7x9w-gq6g",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.14"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.42"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-68kf-8d6f-hdsy",
             "cve": "CVE-2026-123125",
             "package": "symfony/validator",
@@ -3845,6 +3876,37 @@
                     "fixedIn": "13.4.36",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.36"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-6wck-thwd-6py1",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Tokenizer rawtext end-tag and CDATA parsing defects enable DOM round-trip mutation and sanitizer bypass",
+            "affectedVersions": "<=2.13.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-qx53-78cf-2vg2",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 },
                 "12": {
                     "from": "12.0.0",
@@ -4489,6 +4551,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-c9ft-2xk7-hwc7",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "low",
+            "title": "Namespace of an implicitly closed svg or math element leaks to later elements, and parsing goes quadratic",
+            "affectedVersions": "<=2.12.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-9w6p-xgqj-g3jr",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.14"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.42"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-cbx2-m9db-bmzd",
             "cve": "CVE-2026-107379",
             "package": "enshrined/svg-sanitize",
@@ -4867,6 +4960,37 @@
                 "13": {
                     "from": "13.0.0",
                     "fixedIn": "13.4.39",
+                    "fixedInElts": false,
+                    "enforcedIn": "13.4.42"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-j9pz-585s-n1x9",
+            "cve": null,
+            "package": "masterminds/html5",
+            "optional": false,
+            "severity": "medium",
+            "title": "Serializer emits '</noscript' unescaped inside <noscript> (attribute values and processing-instruction data)",
+            "affectedVersions": "<=2.12.0",
+            "link": "https://github.com/Masterminds/html5-php/security/advisories/GHSA-f6fp-hx42-x958",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": "14.3.14",
+                    "fixedInElts": false,
+                    "enforcedIn": "14.3.14"
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": "13.4.42",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.42"
                 },
@@ -5414,6 +5538,37 @@
             "explanation": null
         },
         {
+            "id": "PKSA-q5t3-8g8c-p7t9",
+            "cve": null,
+            "package": "egulias/email-validator",
+            "optional": false,
+            "severity": "high",
+            "title": "SMTP command injection through an unfolded CRLF in a quoted local part, a comment and a domain literal",
+            "affectedVersions": ">=1.2.17,<=4.0.5",
+            "link": "https://github.com/egulias/EmailValidator/security/advisories/GHSA-gqww-hx7q-rvqm",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
             "id": "PKSA-qbjw-g7cw-56zd",
             "cve": "CVE-2026-156108",
             "package": "guzzlehttp/guzzle",
@@ -5614,6 +5769,37 @@
                     "fixedIn": "13.4.30",
                     "fixedInElts": false,
                     "enforcedIn": "13.4.30"
+                },
+                "12": {
+                    "from": "12.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                }
+            },
+            "explanation": null
+        },
+        {
+            "id": "PKSA-vkg8-98zx-4wms",
+            "cve": null,
+            "package": "egulias/email-validator",
+            "optional": false,
+            "severity": "high",
+            "title": "Quadratic CPU use in RFCValidation on long Unicode domain labels",
+            "affectedVersions": "<=4.0.5",
+            "link": "https://github.com/egulias/EmailValidator/security/advisories/GHSA-8fc8-4g95-gg3h",
+            "affected": {
+                "14": {
+                    "from": "14.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
+                },
+                "13": {
+                    "from": "13.0.0",
+                    "fixedIn": null,
+                    "fixedInElts": false,
+                    "enforcedIn": null
                 },
                 "12": {
                     "from": "12.0.0",
